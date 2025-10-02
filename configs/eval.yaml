@@ -1,0 +1,8 @@
+metrics:
+  - accuracy
+  - ece
+  - variance
+confidence_interval: 0.95
+seeds: [1, 2, 3, 4, 5]
+dev_size: 100
+

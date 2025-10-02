@@ -1,0 +1,13 @@
+defaults: []
+temperature: [0.0, 0.2, 0.3, 0.7]
+top_p: [0.9, 0.95, 1.0]
+top_k: [0, 50]
+do_sample: true
+num_return_sequences: 5
+max_new_tokens: 256
+repetition_penalty: 1.0
+seed: 123
+strategies: ["greedy", "beam", "nucleus"]
+beam_widths: [2, 5]
+stop_sequences: ["\n\n### END", "<END>", "␟"]
+

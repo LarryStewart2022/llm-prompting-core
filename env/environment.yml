@@ -1,0 +1,10 @@
+name: llm-prompting-core
+channels: [conda-forge, pytorch]
+dependencies:
+  - python=3.10
+  - pytorch
+  - cudatoolkit=11.8  # remove if CPU-only
+  - pip
+  - pip:
+      - -r requirements.txt
+

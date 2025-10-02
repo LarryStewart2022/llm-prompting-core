@@ -1,0 +1,7 @@
+model_name: "meta-llama/Llama-3-8b-instruct"   # change as needed
+cache_dir: ".cache"
+data_dir: "data"
+prompts_dir: "prompts"
+results_dir: "results"
+reports_dir: "reports"
+

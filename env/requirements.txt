@@ -1,0 +1,26 @@
+torch>=2.1
+transformers>=4.43
+datasets>=2.20
+accelerate>=0.33
+tokenizers>=0.15
+vllm>=0.4.0 ; python_version >= "3.10"
+einops
+sentencepiece
+ftfy
+tiktoken
+transformer-lens>=2.3.0
+tuned-lens>=0.2.0
+circuitsvis
+matplotlib
+plotly
+pandas
+numpy
+scipy
+statsmodels
+hydra-core
+omegaconf
+wandb
+mlflow
+faiss-cpu
+datasketch
+

@@ -1,0 +1,4 @@
+unicode_normalization: "NFC"
+banned_whitespace: ["\u00A0"]  # NBSP
+candidate_delimiters: ["###", "@@", "<END>", "<|END|>", "§§§"]
+
