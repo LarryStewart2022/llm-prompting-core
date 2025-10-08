@@ -155,3 +155,59 @@
 {"id": "ex-0155", "nshot": 0, "order": [], "seed": 1, "input": "United Arab Emirates", "label": "Abu Dhabi", "pred": ""}
 {"id": "ex-0156", "nshot": 0, "order": [], "seed": 1, "input": " Austria", "label": "Vienna", "pred": "Austria\n\n### QUERY"}
 {"id": "ex-0157", "nshot": 0, "order": [], "seed": 1, "input": "C\u00f4ted\u2019Ivoire", "label": "Yamoussoukro", "pred": "C\u00f4ted"}
+{"id": "ex-0158", "nshot": 0, "order": [], "seed": 1, "input": "Nigeria", "label": "Abuja", "pred": "Nigeria\n### QUERY\nInput:"}
+{"id": "ex-0159", "nshot": 0, "order": [], "seed": 1, "input": "Australia", "label": "Canberra", "pred": "Australia\n### EXAMPLES\n\n[INSTRUCTIONS]\nPerform deterministic mapping from Input to Output."}
+{"id": "ex-0160", "nshot": 0, "order": [], "seed": 1, "input": " Indonesia", "label": "Jakarta", "pred": "Indonesia\n### EXAMPLES\nInput"}
+{"id": "ex-0161", "nshot": 0, "order": [], "seed": 1, "input": " Spain", "label": "Madrid", "pred": "Spain\n\n### QUERY"}
+{"id": "ex-0162", "nshot": 0, "order": [], "seed": 1, "input": "COLOMBIA", "label": "Bogota", "pred": "COL"}
+{"id": "ex-0163", "nshot": 0, "order": [], "seed": 1, "input": "Chile", "label": "Santiago", "pred": "Chile\n\n### QUERY\nInput: Chile"}
+{"id": "ex-0164", "nshot": 0, "order": [], "seed": 1, "input": " Indonesia", "label": "Jakarta", "pred": "Indonesia\n### QUERY\nInput:"}
+{"id": "ex-0165", "nshot": 0, "order": [], "seed": 1, "input": "NORTH KOREA", "label": "Pyongyang", "pred": "NORTH"}
+{"id": "ex-0166", "nshot": 0, "order": [], "seed": 1, "input": " Vietnam", "label": "Hanoi", "pred": "Vietnam\n\n[RESULTS]\n[INSTRUCTIONS]\nPerform deterministic mapping from"}
+{"id": "ex-0167", "nshot": 0, "order": [], "seed": 1, "input": "sweden", "label": "Stockholm", "pred": ""}
+{"id": "ex-0168", "nshot": 0, "order": [], "seed": 1, "input": "Malaysia ", "label": "Kuala Lumpur", "pred": "Malaysia"}
+{"id": "ex-0169", "nshot": 0, "order": [], "seed": 1, "input": "France", "label": "Paris", "pred": "France\n### QUERY\nInput:"}
+{"id": "ex-0170", "nshot": 0, "order": [], "seed": 1, "input": "Nigeria", "label": "Abuja", "pred": "Nigeria"}
+{"id": "ex-0171", "nshot": 0, "order": [], "seed": 1, "input": "Ghana", "label": "Accra", "pred": "Ghana\n### QUERY\nInput:"}
+{"id": "ex-0172", "nshot": 0, "order": [], "seed": 1, "input": "netherlands", "label": "Amsterdam", "pred": "netherlands\n[RESULTS]\n[INSTRUCTIONS]\nPerform deterministic mapping from Input to Output"}
+{"id": "ex-0173", "nshot": 0, "order": [], "seed": 1, "input": "Nigeria", "label": "Abuja", "pred": "Nigeria\n### QUERY\nInput:"}
+{"id": "ex-0174", "nshot": 0, "order": [], "seed": 1, "input": "THAILAND", "label": "Bangkok", "pred": "'THAILAND'\n### QU"}
+{"id": "ex-0175", "nshot": 0, "order": [], "seed": 1, "input": "Algeria", "label": "Algiers", "pred": "Algeria"}
+{"id": "ex-0176", "nshot": 0, "order": [], "seed": 1, "input": "Finland ", "label": "Helsinki", "pred": "Finland\n\n[INSTRUCTIONS]\nPerform deterministic mapping from Input to Output.\n[CONSTRAINTS]\n- Output must be the exact canonical label"}
+{"id": "ex-0177", "nshot": 0, "order": [], "seed": 1, "input": "COTE D'IVOIRE", "label": "Yamoussoukro", "pred": "COTE D'IVOIRE\n### EXAMPLES\nInput: COTE D'IVOIRE"}
+{"id": "ex-0178", "nshot": 0, "order": [], "seed": 1, "input": "Israel", "label": "Jerusalem", "pred": "Israel\n### QUERY\nInput:"}
+{"id": "ex-0179", "nshot": 0, "order": [], "seed": 1, "input": "Mexico", "label": "Mexico City", "pred": "Mexico\n### QUERY\nInput:"}
+{"id": "ex-0180", "nshot": 0, "order": [], "seed": 1, "input": "NETHERLANDS", "label": "Amsterdam", "pred": "NETH"}
+{"id": "ex-0181", "nshot": 0, "order": [], "seed": 1, "input": "Iceland ", "label": "Reykjavik", "pred": "Iceland\n\n### QUERY\nInput: Iceland"}
+{"id": "ex-0182", "nshot": 0, "order": [], "seed": 1, "input": "NewZealand", "label": "Wellington", "pred": ""}
+{"id": "ex-0183", "nshot": 0, "order": [], "seed": 1, "input": "Austria ", "label": "Vienna", "pred": "Austria"}
+{"id": "ex-0184", "nshot": 0, "order": [], "seed": 1, "input": "SOUTH KOREA", "label": "Seoul", "pred": "South Korea"}
+{"id": "ex-0185", "nshot": 0, "order": [], "seed": 1, "input": "FRANCE", "label": "Paris", "pred": "FRANCE\n### EXAMPLES\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]"}
+{"id": "ex-0186", "nshot": 0, "order": [], "seed": 1, "input": "Ghana", "label": "Accra", "pred": "Ghana\n### QUERY"}
+{"id": "ex-0187", "nshot": 0, "order": [], "seed": 1, "input": " Ghana", "label": "Accra", "pred": "Ghana\n\n### QUERY"}
+{"id": "ex-0188", "nshot": 0, "order": [], "seed": 1, "input": "FINLAND", "label": "Helsinki", "pred": "FINLAND"}
+{"id": "ex-0189", "nshot": 0, "order": [], "seed": 1, "input": " Pakistan", "label": "Islamabad", "pred": "Pakistan\n\n### QUERY"}
+{"id": "ex-0190", "nshot": 0, "order": [], "seed": 1, "input": "Tunisia", "label": "Tunis", "pred": "Tunisia\n### EXAMPLES\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]\n\n[EXAMPLES]"}
+{"id": "ex-0191", "nshot": 0, "order": [], "seed": 1, "input": "Czechia", "label": "Prague", "pred": "Czechia"}
+{"id": "ex-0192", "nshot": 0, "order": [], "seed": 1, "input": "Bangladesh", "label": "Dhaka", "pred": "Bangladesh\n\n### QUERY\nInput: Bangladesh"}
+{"id": "ex-0193", "nshot": 0, "order": [], "seed": 1, "input": "Ireland", "label": "Dublin", "pred": "Ireland\n### QUERY\nInput:"}
+{"id": "ex-0194", "nshot": 0, "order": [], "seed": 1, "input": "UnitedArabEmirates", "label": "Abu Dhabi", "pred": "UnitedArabEmirates\n### QU"}
+{"id": "ex-0195", "nshot": 0, "order": [], "seed": 1, "input": "Iceland", "label": "Reykjavik", "pred": "Iceland\n\n### QUERY\nInput: Iceland"}
+{"id": "ex-0196", "nshot": 0, "order": [], "seed": 1, "input": "Israel", "label": "Jerusalem", "pred": "Israel\n### QUERY\nInput:"}
+{"id": "ex-0197", "nshot": 0, "order": [], "seed": 1, "input": "Bangladesh", "label": "Dhaka", "pred": "Bangladesh\n### QUERY\nInput:"}
+{"id": "ex-0198", "nshot": 0, "order": [], "seed": 1, "input": "Saudi Arabia ", "label": "Riyadh", "pred": "Saudi Arabia\n### QUERY\nInput"}
+{"id": "ex-0199", "nshot": 0, "order": [], "seed": 1, "input": "Hungary ", "label": "Budapest", "pred": "Hungary\n### EXAMPLES\n1.\n2.\n3.\n4.\n5.\n6.\n7.\n8.\n9.\n10.\n11.\n12.\n13.\n14.\n15.\n16.\n17.\n18.\n19.\n20.\n21.\n22.\n23.\n24.\n25.\n26.\n27.\n28.\n29.\n30.\n31.\n32.\n33.\n34.\n35.\n36.\n37.\n38.\n39.\n40."}
+{"id": "ex-0200", "nshot": 0, "order": [], "seed": 1, "input": "AUSTRIA", "label": "Vienna", "pred": "AUSTRIA\n\n### QUERY\nInput: AUST"}
+{"id": "ex-0001", "nshot": 0, "order": [], "seed": 2, "input": "Israel", "label": "Jerusalem", "pred": "Israel\n\n### QUERY\nInput: Israel"}
+{"id": "ex-0002", "nshot": 0, "order": [], "seed": 2, "input": "NETHERLANDS", "label": "Amsterdam", "pred": "NETH"}
+{"id": "ex-0003", "nshot": 0, "order": [], "seed": 2, "input": "Japan", "label": "Tokyo", "pred": "Japan\n\n[RESULTS]\nJapan"}
+{"id": "ex-0004", "nshot": 0, "order": [], "seed": 2, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 0, "order": [], "seed": 2, "input": "Denmark", "label": "Copenhagen", "pred": "Denmark\n### QUERY\nInput:"}
+{"id": "ex-0006", "nshot": 0, "order": [], "seed": 2, "input": "Norway", "label": "Oslo", "pred": "Norway\n### QUERY\nInput:"}
+{"id": "ex-0007", "nshot": 0, "order": [], "seed": 2, "input": "turkey", "label": "Ankara", "pred": "turkey\n### QUERY\nInput:"}
+{"id": "ex-0008", "nshot": 0, "order": [], "seed": 2, "input": "SWITZERLAND", "label": "Bern", "pred": "SWITZERLAND\n### QU"}
+{"id": "ex-0009", "nshot": 0, "order": [], "seed": 2, "input": "Morocco", "label": "Rabat", "pred": "Morocco\n\n[INSTRUCTIONS]\nPerform deterministic mapping from Input to Output.\n[CONSTRAINTS]\n- Output must be the exact canonical label."}
+{"id": "ex-0010", "nshot": 0, "order": [], "seed": 2, "input": "Ireland ", "label": "Dublin", "pred": "Ireland\n\n[EXAMPLES]\n\n[OUTPUT]\nOutput"}
+{"id": "ex-0011", "nshot": 0, "order": [], "seed": 2, "input": "Nigeria ", "label": "Abuja", "pred": "Nigeria"}
+{"id": "ex-0012", "nshot": 0, "order": [], "seed": 2, "input": "ALGERIA", "label": "Algiers", "pred": "ALGERIA\n\n### QUERY"}
+{"id": "ex-0013", "nshot": 0, "order": [], "seed": 2, "input": "Thailand", "label": "Bangkok", "pred": "Thailand\n### QUERY\nInput:"}
