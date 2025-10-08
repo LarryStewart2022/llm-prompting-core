@@ -1,0 +1,200 @@
+{"id": "ex-0001", "input": "Israel", "label": "Jerusalem"}
+{"id": "ex-0002", "input": "NETHERLANDS", "label": "Amsterdam"}
+{"id": "ex-0003", "input": "Japan", "label": "Tokyo"}
+{"id": "ex-0004", "input": "ALGERIA", "label": "Algiers"}
+{"id": "ex-0005", "input": "Denmark", "label": "Copenhagen"}
+{"id": "ex-0006", "input": "Norway", "label": "Oslo"}
+{"id": "ex-0007", "input": "turkey", "label": "Ankara"}
+{"id": "ex-0008", "input": "SWITZERLAND", "label": "Bern"}
+{"id": "ex-0009", "input": "Morocco", "label": "Rabat"}
+{"id": "ex-0010", "input": "Ireland ", "label": "Dublin"}
+{"id": "ex-0011", "input": "Nigeria ", "label": "Abuja"}
+{"id": "ex-0012", "input": "ALGERIA", "label": "Algiers"}
+{"id": "ex-0013", "input": "Thailand", "label": "Bangkok"}
+{"id": "ex-0014", "input": "united kingdom", "label": "London"}
+{"id": "ex-0015", "input": "INDONESIA", "label": "Jakarta"}
+{"id": "ex-0016", "input": "Australia", "label": "Canberra"}
+{"id": "ex-0017", "input": "germany", "label": "Berlin"}
+{"id": "ex-0018", "input": "GERMANY", "label": "Berlin"}
+{"id": "ex-0019", "input": "UnitedKingdom", "label": "London"}
+{"id": "ex-0020", "input": "Greece", "label": "Athens"}
+{"id": "ex-0021", "input": "Norway", "label": "Oslo"}
+{"id": "ex-0022", "input": "Pakistan", "label": "Islamabad"}
+{"id": "ex-0023", "input": "Saudi Arabia", "label": "Riyadh"}
+{"id": "ex-0024", "input": "Japan", "label": "Tokyo"}
+{"id": "ex-0025", "input": "Singapore", "label": "Singapore"}
+{"id": "ex-0026", "input": "Hungary ", "label": "Budapest"}
+{"id": "ex-0027", "input": "ghana", "label": "Accra"}
+{"id": "ex-0028", "input": "Egypt ", "label": "Cairo"}
+{"id": "ex-0029", "input": "ethiopia", "label": "Addis Ababa"}
+{"id": "ex-0030", "input": "Thailand", "label": "Bangkok"}
+{"id": "ex-0031", "input": " Australia", "label": "Canberra"}
+{"id": "ex-0032", "input": "Turkey", "label": "Ankara"}
+{"id": "ex-0033", "input": "China", "label": "Beijing"}
+{"id": "ex-0034", "input": "Indonesia", "label": "Jakarta"}
+{"id": "ex-0035", "input": "denmark", "label": "Copenhagen"}
+{"id": "ex-0036", "input": "France ", "label": "Paris"}
+{"id": "ex-0037", "input": "Tunisia ", "label": "Tunis"}
+{"id": "ex-0038", "input": "Congo(DemocraticRepublic)", "label": "Kinshasa"}
+{"id": "ex-0039", "input": " Austria", "label": "Vienna"}
+{"id": "ex-0040", "input": "Ethiopia", "label": "Addis Ababa"}
+{"id": "ex-0041", "input": "Australia", "label": "Canberra"}
+{"id": "ex-0042", "input": "Mexico", "label": "Mexico City"}
+{"id": "ex-0043", "input": "denmark", "label": "Copenhagen"}
+{"id": "ex-0044", "input": "austria", "label": "Vienna"}
+{"id": "ex-0045", "input": "Greece", "label": "Athens"}
+{"id": "ex-0046", "input": "Tunisia", "label": "Tunis"}
+{"id": "ex-0047", "input": " Mexico", "label": "Mexico City"}
+{"id": "ex-0048", "input": "Ireland ", "label": "Dublin"}
+{"id": "ex-0049", "input": "UnitedKingdom", "label": "London"}
+{"id": "ex-0050", "input": "Chile", "label": "Santiago"}
+{"id": "ex-0051", "input": "Ireland", "label": "Dublin"}
+{"id": "ex-0052", "input": "ARGENTINA", "label": "Buenos Aires"}
+{"id": "ex-0053", "input": "BRAZIL", "label": "Brasilia"}
+{"id": "ex-0054", "input": "SAUDI ARABIA", "label": "Riyadh"}
+{"id": "ex-0055", "input": "finland", "label": "Helsinki"}
+{"id": "ex-0056", "input": "Congo (Democratic Republic)", "label": "Kinshasa"}
+{"id": "ex-0057", "input": "ITALY", "label": "Rome"}
+{"id": "ex-0058", "input": "morocco", "label": "Rabat"}
+{"id": "ex-0059", "input": " South Korea", "label": "Seoul"}
+{"id": "ex-0060", "input": "THAILAND", "label": "Bangkok"}
+{"id": "ex-0061", "input": "Belgium", "label": "Brussels"}
+{"id": "ex-0062", "input": " Chile", "label": "Santiago"}
+{"id": "ex-0063", "input": "Portugal", "label": "Lisbon"}
+{"id": "ex-0064", "input": "malaysia", "label": "Kuala Lumpur"}
+{"id": "ex-0065", "input": "Iceland ", "label": "Reykjavik"}
+{"id": "ex-0066", "input": "United Arab Emirates", "label": "Abu Dhabi"}
+{"id": "ex-0067", "input": "UNITED ARAB EMIRATES", "label": "Abu Dhabi"}
+{"id": "ex-0068", "input": "Argentina ", "label": "Buenos Aires"}
+{"id": "ex-0069", "input": "PHILIPPINES", "label": "Manila"}
+{"id": "ex-0070", "input": "Hungary", "label": "Budapest"}
+{"id": "ex-0071", "input": "Ethiopia ", "label": "Addis Ababa"}
+{"id": "ex-0072", "input": "Portugal", "label": "Lisbon"}
+{"id": "ex-0073", "input": "italy", "label": "Rome"}
+{"id": "ex-0074", "input": "south africa", "label": "Pretoria"}
+{"id": "ex-0075", "input": " Turkey", "label": "Ankara"}
+{"id": "ex-0076", "input": "Cote d'Ivoire ", "label": "Yamoussoukro"}
+{"id": "ex-0077", "input": "ICELAND", "label": "Reykjavik"}
+{"id": "ex-0078", "input": "Portugal", "label": "Lisbon"}
+{"id": "ex-0079", "input": "Norway", "label": "Oslo"}
+{"id": "ex-0080", "input": "ireland", "label": "Dublin"}
+{"id": "ex-0081", "input": "Chile", "label": "Santiago"}
+{"id": "ex-0082", "input": "denmark", "label": "Copenhagen"}
+{"id": "ex-0083", "input": "SOUTH KOREA", "label": "Seoul"}
+{"id": "ex-0084", "input": "Israel ", "label": "Jerusalem"}
+{"id": "ex-0085", "input": " Argentina", "label": "Buenos Aires"}
+{"id": "ex-0086", "input": "Austria", "label": "Vienna"}
+{"id": "ex-0087", "input": "Chile", "label": "Santiago"}
+{"id": "ex-0088", "input": "Brazil", "label": "Brasilia"}
+{"id": "ex-0089", "input": "greece", "label": "Athens"}
+{"id": "ex-0090", "input": "Nigeria", "label": "Abuja"}
+{"id": "ex-0091", "input": "Finland ", "label": "Helsinki"}
+{"id": "ex-0092", "input": "ethiopia", "label": "Addis Ababa"}
+{"id": "ex-0093", "input": "Nigeria", "label": "Abuja"}
+{"id": "ex-0094", "input": "egypt", "label": "Cairo"}
+{"id": "ex-0095", "input": "PORTUGAL", "label": "Lisbon"}
+{"id": "ex-0096", "input": "Saudi Arabia ", "label": "Riyadh"}
+{"id": "ex-0097", "input": "Israel ", "label": "Jerusalem"}
+{"id": "ex-0098", "input": "Poland ", "label": "Warsaw"}
+{"id": "ex-0099", "input": "Thailand", "label": "Bangkok"}
+{"id": "ex-0100", "input": "morocco", "label": "Rabat"}
+{"id": "ex-0101", "input": "Norway", "label": "Oslo"}
+{"id": "ex-0102", "input": "Austria", "label": "Vienna"}
+{"id": "ex-0103", "input": "SouthKorea", "label": "Seoul"}
+{"id": "ex-0104", "input": "Chile", "label": "Santiago"}
+{"id": "ex-0105", "input": "Finland", "label": "Helsinki"}
+{"id": "ex-0106", "input": "Israel", "label": "Jerusalem"}
+{"id": "ex-0107", "input": "kenya", "label": "Nairobi"}
+{"id": "ex-0108", "input": "Malaysia", "label": "Kuala Lumpur"}
+{"id": "ex-0109", "input": "Turkey", "label": "Ankara"}
+{"id": "ex-0110", "input": "Kenya", "label": "Nairobi"}
+{"id": "ex-0111", "input": "UnitedStates", "label": "Washington"}
+{"id": "ex-0112", "input": "COTE D'IVOIRE", "label": "Yamoussoukro"}
+{"id": "ex-0113", "input": "Coted'Ivoire", "label": "Yamoussoukro"}
+{"id": "ex-0114", "input": "Spain", "label": "Madrid"}
+{"id": "ex-0115", "input": "Turkey", "label": "Ankara"}
+{"id": "ex-0116", "input": "germany", "label": "Berlin"}
+{"id": "ex-0117", "input": "Congo(DemocraticRepublic)", "label": "Kinshasa"}
+{"id": "ex-0118", "input": "United States", "label": "Washington"}
+{"id": "ex-0119", "input": "peru", "label": "Lima"}
+{"id": "ex-0120", "input": " Finland", "label": "Helsinki"}
+{"id": "ex-0121", "input": "Spain", "label": "Madrid"}
+{"id": "ex-0122", "input": "Greece ", "label": "Athens"}
+{"id": "ex-0123", "input": "Singapore ", "label": "Singapore"}
+{"id": "ex-0124", "input": "Ghana ", "label": "Accra"}
+{"id": "ex-0125", "input": "United States", "label": "Washington"}
+{"id": "ex-0126", "input": "Greece ", "label": "Athens"}
+{"id": "ex-0127", "input": "Egypt", "label": "Cairo"}
+{"id": "ex-0128", "input": "Pakistan ", "label": "Islamabad"}
+{"id": "ex-0129", "input": "Colombia", "label": "Bogota"}
+{"id": "ex-0130", "input": "Egypt", "label": "Cairo"}
+{"id": "ex-0131", "input": "South Korea ", "label": "Seoul"}
+{"id": "ex-0132", "input": "Switzerland ", "label": "Bern"}
+{"id": "ex-0133", "input": "finland", "label": "Helsinki"}
+{"id": "ex-0134", "input": "SWITZERLAND", "label": "Bern"}
+{"id": "ex-0135", "input": "Sweden", "label": "Stockholm"}
+{"id": "ex-0136", "input": "Algeria ", "label": "Algiers"}
+{"id": "ex-0137", "input": "Singapore", "label": "Singapore"}
+{"id": "ex-0138", "input": "thailand", "label": "Bangkok"}
+{"id": "ex-0139", "input": "FINLAND", "label": "Helsinki"}
+{"id": "ex-0140", "input": " Algeria", "label": "Algiers"}
+{"id": "ex-0141", "input": "Philippines", "label": "Manila"}
+{"id": "ex-0142", "input": "new zealand", "label": "Wellington"}
+{"id": "ex-0143", "input": " Philippines", "label": "Manila"}
+{"id": "ex-0144", "input": "PERU", "label": "Lima"}
+{"id": "ex-0145", "input": "Argentina ", "label": "Buenos Aires"}
+{"id": "ex-0146", "input": "Turkey", "label": "Ankara"}
+{"id": "ex-0147", "input": "Switzerland", "label": "Bern"}
+{"id": "ex-0148", "input": "BANGLADESH", "label": "Dhaka"}
+{"id": "ex-0149", "input": "Pakistan", "label": "Islamabad"}
+{"id": "ex-0150", "input": " United Kingdom", "label": "London"}
+{"id": "ex-0151", "input": "TUNISIA", "label": "Tunis"}
+{"id": "ex-0152", "input": "Italy ", "label": "Rome"}
+{"id": "ex-0153", "input": "Netherlands", "label": "Amsterdam"}
+{"id": "ex-0154", "input": "AUSTRIA", "label": "Vienna"}
+{"id": "ex-0155", "input": "United Arab Emirates", "label": "Abu Dhabi"}
+{"id": "ex-0156", "input": " Austria", "label": "Vienna"}
+{"id": "ex-0157", "input": "Côted’Ivoire", "label": "Yamoussoukro"}
+{"id": "ex-0158", "input": "Nigeria", "label": "Abuja"}
+{"id": "ex-0159", "input": "Australia", "label": "Canberra"}
+{"id": "ex-0160", "input": " Indonesia", "label": "Jakarta"}
+{"id": "ex-0161", "input": " Spain", "label": "Madrid"}
+{"id": "ex-0162", "input": "COLOMBIA", "label": "Bogota"}
+{"id": "ex-0163", "input": "Chile", "label": "Santiago"}
+{"id": "ex-0164", "input": " Indonesia", "label": "Jakarta"}
+{"id": "ex-0165", "input": "NORTH KOREA", "label": "Pyongyang"}
+{"id": "ex-0166", "input": " Vietnam", "label": "Hanoi"}
+{"id": "ex-0167", "input": "sweden", "label": "Stockholm"}
+{"id": "ex-0168", "input": "Malaysia ", "label": "Kuala Lumpur"}
+{"id": "ex-0169", "input": "France", "label": "Paris"}
+{"id": "ex-0170", "input": "Nigeria", "label": "Abuja"}
+{"id": "ex-0171", "input": "Ghana", "label": "Accra"}
+{"id": "ex-0172", "input": "netherlands", "label": "Amsterdam"}
+{"id": "ex-0173", "input": "Nigeria", "label": "Abuja"}
+{"id": "ex-0174", "input": "THAILAND", "label": "Bangkok"}
+{"id": "ex-0175", "input": "Algeria", "label": "Algiers"}
+{"id": "ex-0176", "input": "Finland ", "label": "Helsinki"}
+{"id": "ex-0177", "input": "COTE D'IVOIRE", "label": "Yamoussoukro"}
+{"id": "ex-0178", "input": "Israel", "label": "Jerusalem"}
+{"id": "ex-0179", "input": "Mexico", "label": "Mexico City"}
+{"id": "ex-0180", "input": "NETHERLANDS", "label": "Amsterdam"}
+{"id": "ex-0181", "input": "Iceland ", "label": "Reykjavik"}
+{"id": "ex-0182", "input": "NewZealand", "label": "Wellington"}
+{"id": "ex-0183", "input": "Austria ", "label": "Vienna"}
+{"id": "ex-0184", "input": "SOUTH KOREA", "label": "Seoul"}
+{"id": "ex-0185", "input": "FRANCE", "label": "Paris"}
+{"id": "ex-0186", "input": "Ghana", "label": "Accra"}
+{"id": "ex-0187", "input": " Ghana", "label": "Accra"}
+{"id": "ex-0188", "input": "FINLAND", "label": "Helsinki"}
+{"id": "ex-0189", "input": " Pakistan", "label": "Islamabad"}
+{"id": "ex-0190", "input": "Tunisia", "label": "Tunis"}
+{"id": "ex-0191", "input": "Czechia", "label": "Prague"}
+{"id": "ex-0192", "input": "Bangladesh", "label": "Dhaka"}
+{"id": "ex-0193", "input": "Ireland", "label": "Dublin"}
+{"id": "ex-0194", "input": "UnitedArabEmirates", "label": "Abu Dhabi"}
+{"id": "ex-0195", "input": "Iceland", "label": "Reykjavik"}
+{"id": "ex-0196", "input": "Israel", "label": "Jerusalem"}
+{"id": "ex-0197", "input": "Bangladesh", "label": "Dhaka"}
+{"id": "ex-0198", "input": "Saudi Arabia ", "label": "Riyadh"}
+{"id": "ex-0199", "input": "Hungary ", "label": "Budapest"}
+{"id": "ex-0200", "input": "AUSTRIA", "label": "Vienna"}

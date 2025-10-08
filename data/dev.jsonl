@@ -1,0 +1,120 @@
+{"id": "ex-0001", "prompt": "Summarize in one sentence: Photosynthesis converts light into chemical energy."}
+{"id": "ex-0002", "prompt": "Given name=Alice and score=42, reply with a compact JSON object."}
+{"id": "ex-0003", "prompt": "Q: What is the capital of Italy? A:"}
+{"id": "ex-0004", "prompt": "Give three synonyms for: robust"}
+{"id": "ex-0005", "prompt": "Summarize in one sentence: Water boils at one hundred degrees Celsius at sea level."}
+{"id": "ex-0006", "prompt": "Q: What is the capital of Brazil? A:"}
+{"id": "ex-0007", "prompt": "Give three synonyms for: secure"}
+{"id": "ex-0008", "prompt": "Sort ascending: 55, 35, 95, 85, 57, 83"}
+{"id": "ex-0009", "prompt": "Is the word 'precise' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0010", "prompt": "Rewrite formally: Paris is the capital of France."}
+{"id": "ex-0011", "prompt": "Compute 55 + 71 ="}
+{"id": "ex-0012", "prompt": "Compute 76 + 35 ="}
+{"id": "ex-0013", "prompt": "Is the word 'modular' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0014", "prompt": "Give three synonyms for: reliable"}
+{"id": "ex-0015", "prompt": "Translate to Italian: Paris is the capital of France."}
+{"id": "ex-0016", "prompt": "Q: What is the capital of Brazil? A:"}
+{"id": "ex-0017", "prompt": "Summarize in one sentence: Water boils at one hundred degrees Celsius at sea level."}
+{"id": "ex-0018", "prompt": "Translate to German: Large language models learn patterns in text."}
+{"id": "ex-0019", "prompt": "Sort ascending: 4, 75, 61, 23, 74, 90"}
+{"id": "ex-0020", "prompt": "Give three synonyms for: modular"}
+{"id": "ex-0021", "prompt": "List three prime numbers greater than 10."}
+{"id": "ex-0022", "prompt": "Compute 14 + 68 ="}
+{"id": "ex-0023", "prompt": "Rewrite formally: Water boils at one hundred degrees Celsius at sea level."}
+{"id": "ex-0024", "prompt": "List three prime numbers greater than 10."}
+{"id": "ex-0025", "prompt": "Give three synonyms for: modular"}
+{"id": "ex-0026", "prompt": "Rewrite formally: Large language models learn patterns in text."}
+{"id": "ex-0027", "prompt": "Translate to German: Large language models learn patterns in text."}
+{"id": "ex-0028", "prompt": "Is the word 'reliable' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0029", "prompt": "Rewrite formally: Paris is the capital of France."}
+{"id": "ex-0030", "prompt": "Rewrite formally: Paris is the capital of France."}
+{"id": "ex-0031", "prompt": "Compute 19 + 14 ="}
+{"id": "ex-0032", "prompt": "Q: What is the capital of Brazil? A:"}
+{"id": "ex-0033", "prompt": "Give three synonyms for: scalable"}
+{"id": "ex-0034", "prompt": "Compute 63 + 41 ="}
+{"id": "ex-0035", "prompt": "Give three synonyms for: reliable"}
+{"id": "ex-0036", "prompt": "Q: What is the capital of Germany? A:"}
+{"id": "ex-0037", "prompt": "Rewrite formally: Paris is the capital of France."}
+{"id": "ex-0038", "prompt": "Translate to German: Water boils at one hundred degrees Celsius at sea level."}
+{"id": "ex-0039", "prompt": "Sort ascending: 27, 71, 22, 30, 82, 76"}
+{"id": "ex-0040", "prompt": "Summarize in one sentence: Paris is the capital of France."}
+{"id": "ex-0041", "prompt": "Sort ascending: 80, 59, 75, 23, 64, 37"}
+{"id": "ex-0042", "prompt": "Translate to German: Photosynthesis converts light into chemical energy."}
+{"id": "ex-0043", "prompt": "Summarize in one sentence: Large language models learn patterns in text."}
+{"id": "ex-0044", "prompt": "List three prime numbers greater than 10."}
+{"id": "ex-0045", "prompt": "Q: What is the capital of Germany? A:"}
+{"id": "ex-0046", "prompt": "Translate to German: Water boils at one hundred degrees Celsius at sea level."}
+{"id": "ex-0047", "prompt": "Given name=Alice and score=42, reply with a compact JSON object."}
+{"id": "ex-0048", "prompt": "Is the word 'secure' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0049", "prompt": "Sort ascending: 50, 53, 16, 76, 60, 87"}
+{"id": "ex-0050", "prompt": "Is the word 'concise' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0051", "prompt": "Is the word 'reliable' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0052", "prompt": "Summarize in one sentence: The quick brown fox jumps over the lazy dog."}
+{"id": "ex-0053", "prompt": "Compute 40 + 16 ="}
+{"id": "ex-0054", "prompt": "Summarize in one sentence: Large language models learn patterns in text."}
+{"id": "ex-0055", "prompt": "Q: What is the capital of Australia? A:"}
+{"id": "ex-0056", "prompt": "Translate to Italian: Water boils at one hundred degrees Celsius at sea level."}
+{"id": "ex-0057", "prompt": "Q: What is the capital of Germany? A:"}
+{"id": "ex-0058", "prompt": "List three prime numbers greater than 10."}
+{"id": "ex-0059", "prompt": "Give three synonyms for: modular"}
+{"id": "ex-0060", "prompt": "Compute 55 + 39 ="}
+{"id": "ex-0061", "prompt": "Translate to French: Large language models learn patterns in text."}
+{"id": "ex-0062", "prompt": "Given name=Alice and score=42, reply with a compact JSON object."}
+{"id": "ex-0063", "prompt": "Translate to Spanish: Paris is the capital of France."}
+{"id": "ex-0064", "prompt": "Is the word 'modular' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0065", "prompt": "Is the word 'secure' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0066", "prompt": "Q: What is the capital of Spain? A:"}
+{"id": "ex-0067", "prompt": "Compute 45 + 28 ="}
+{"id": "ex-0068", "prompt": "Translate to German: Paris is the capital of France."}
+{"id": "ex-0069", "prompt": "Sort ascending: 71, 66, 65, 19, 99, 52"}
+{"id": "ex-0070", "prompt": "Is the word 'secure' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0071", "prompt": "Sort ascending: 60, 98, 23, 39, 72, 35"}
+{"id": "ex-0072", "prompt": "Give three synonyms for: robust"}
+{"id": "ex-0073", "prompt": "Give three synonyms for: reliable"}
+{"id": "ex-0074", "prompt": "Sort ascending: 92, 84, 92, 4, 27, 99"}
+{"id": "ex-0075", "prompt": "Sort ascending: 2, 17, 21, 3, 89, 25"}
+{"id": "ex-0076", "prompt": "Summarize in one sentence: Water boils at one hundred degrees Celsius at sea level."}
+{"id": "ex-0077", "prompt": "Is the word 'modular' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0078", "prompt": "Summarize in one sentence: Paris is the capital of France."}
+{"id": "ex-0079", "prompt": "Translate to Italian: Photosynthesis converts light into chemical energy."}
+{"id": "ex-0080", "prompt": "Rewrite formally: The quick brown fox jumps over the lazy dog."}
+{"id": "ex-0081", "prompt": "Translate to Italian: Large language models learn patterns in text."}
+{"id": "ex-0082", "prompt": "Rewrite formally: Large language models learn patterns in text."}
+{"id": "ex-0083", "prompt": "Rewrite formally: The quick brown fox jumps over the lazy dog."}
+{"id": "ex-0084", "prompt": "Summarize in one sentence: Large language models learn patterns in text."}
+{"id": "ex-0085", "prompt": "Sort ascending: 85, 86, 78, 29, 95, 21"}
+{"id": "ex-0086", "prompt": "Given name=Alice and score=42, reply with a compact JSON object."}
+{"id": "ex-0087", "prompt": "Sort ascending: 85, 3, 22, 74, 37, 12"}
+{"id": "ex-0088", "prompt": "Rewrite formally: Large language models learn patterns in text."}
+{"id": "ex-0089", "prompt": "Give three synonyms for: precise"}
+{"id": "ex-0090", "prompt": "Rewrite formally: Water boils at one hundred degrees Celsius at sea level."}
+{"id": "ex-0091", "prompt": "List three prime numbers greater than 10."}
+{"id": "ex-0092", "prompt": "Sort ascending: 94, 46, 54, 39, 83, 70"}
+{"id": "ex-0093", "prompt": "Summarize in one sentence: Photosynthesis converts light into chemical energy."}
+{"id": "ex-0094", "prompt": "Q: What is the capital of Japan? A:"}
+{"id": "ex-0095", "prompt": "Given name=Alice and score=42, reply with a compact JSON object."}
+{"id": "ex-0096", "prompt": "Given name=Alice and score=42, reply with a compact JSON object."}
+{"id": "ex-0097", "prompt": "Is the word 'scalable' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0098", "prompt": "Q: What is the capital of Italy? A:"}
+{"id": "ex-0099", "prompt": "Q: What is the capital of Brazil? A:"}
+{"id": "ex-0100", "prompt": "Translate to German: Paris is the capital of France."}
+{"id": "ex-0101", "prompt": "Is the word 'precise' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0102", "prompt": "Translate to Italian: Paris is the capital of France."}
+{"id": "ex-0103", "prompt": "Q: What is the capital of Japan? A:"}
+{"id": "ex-0104", "prompt": "Compute 14 + 92 ="}
+{"id": "ex-0105", "prompt": "Rewrite formally: Photosynthesis converts light into chemical energy."}
+{"id": "ex-0106", "prompt": "Q: What is the capital of Italy? A:"}
+{"id": "ex-0107", "prompt": "Sort ascending: 18, 29, 69, 56, 34, 81"}
+{"id": "ex-0108", "prompt": "List three prime numbers greater than 10."}
+{"id": "ex-0109", "prompt": "Summarize in one sentence: Paris is the capital of France."}
+{"id": "ex-0110", "prompt": "Given name=Alice and score=42, reply with a compact JSON object."}
+{"id": "ex-0111", "prompt": "List three prime numbers greater than 10."}
+{"id": "ex-0112", "prompt": "Is the word 'precise' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0113", "prompt": "Is the word 'modular' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0114", "prompt": "Is the word 'reliable' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0115", "prompt": "Give three synonyms for: reliable"}
+{"id": "ex-0116", "prompt": "Is the word 'robust' positive, negative, or neutral in sentiment?"}
+{"id": "ex-0117", "prompt": "Translate to Spanish: Paris is the capital of France."}
+{"id": "ex-0118", "prompt": "Give three synonyms for: robust"}
+{"id": "ex-0119", "prompt": "Sort ascending: 97, 14, 46, 90, 91, 9"}
+{"id": "ex-0120", "prompt": "Is the word 'robust' positive, negative, or neutral in sentiment?"}
