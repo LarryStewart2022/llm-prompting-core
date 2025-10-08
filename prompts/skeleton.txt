@@ -10,8 +10,10 @@ EXEMPLARS (optional)
 # Add few-shot examples in `prompts/examples/`
 
 EDGE-PIN
-Clarify assumptions and stop when task is complete.
+Clarify assumptions and stop when task is complete. Repeat the single most critical
+constraint again near the end to reinforce it.
 
 STOP
+### END
 <END>
 
