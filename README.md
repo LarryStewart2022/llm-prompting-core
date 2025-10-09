@@ -89,7 +89,36 @@ Decision rule:
 - Outputs under `results/module{0,1,2,3}/`
 - Write-ups in `reports/`
 
+### QA and Reproducibility
+
+**Quick QA Tests:**
+```powershell
+# Run all QA checks
+make qa
+
+# Individual tests
+make guard              # ICL policy check
+make test-determinism   # Determinism smoke test
+make validate-profiles  # Profile validation
+make test-ollama        # Ollama connection test
+```
+
+**Reproduce Module 3 ICL Experiment:**
+```powershell
+make reproduce-module3
+```
+
+**Profile Configuration:**
+- **Deterministic**: `do_sample=false`, `temperature=0.0` (for evaluation)
+- **Default**: `temperature=0.2`, `top_p=1.0` (balanced)
+- **Creative**: `temperature=0.7`, `top_p=0.95` (high diversity)
+
+**ICL Guard Policy:**
+- Exemplars allowed only if Δ ≥ 10 pp AND 95% CI lower bound > 0
+- Current Module 3 result: **OMIT** exemplars (Δ = 5.6 pp < threshold)
+
 ### Notes
 - GPU runs: use your CUDA-enabled conda environment and set `torch_dtype=float16` (already supported in scripts). Limit `max_new_tokens` (64–128) for speed.
 - Module 1 may yield diffuse commitment on small checkpoints; policies (constraints-first + edge pinning) remain valid even without a single causal layer.
+- **All evaluation runs use deterministic profile** unless explicitly testing sampling behavior.
 
