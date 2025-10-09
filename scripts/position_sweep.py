@@ -1,3 +1,7 @@
+import os, sys
+os.environ.setdefault("TRANSFORMERS_NO_TORCHVISION", "1")
+os.environ.setdefault("TORCHVISION_DISABLE_NMS_OP", "1")
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "third_party"))
 import argparse, json, random
 from transformers import AutoModelForCausalLM, AutoTokenizer
 import torch
