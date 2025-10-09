@@ -12,21 +12,27 @@ def render_prompt(task_header, constraints, exemplars, x, end_marker):
         for e in exemplars:
             lines.append(f"Input: {e['input']}\nOutput: {e['label']}")
     lines += ["### QUERY", f"Input: {x}", "Output:"]
+    # Edge pin: restate the single most critical constraint near the end
+    lines.append("Output ONLY the capital city name (ASCII, Title Case), or UNKNOWN.")
     if end_marker:
         lines.append(end_marker)
     return "\n".join(lines)
 
 def gen(model, tok, prompt, cfg):
     ipt = tok(prompt, return_tensors="pt").to(model.device)
+    # Deterministic decoding for this task to reduce variance
     out = model.generate(
         **ipt,
-        do_sample=cfg["profiles"]["default"]["do_sample"],
-        temperature=cfg["profiles"]["default"]["temperature"],
-        top_p=cfg["profiles"]["default"]["top_p"],
-        max_new_tokens=cfg["profiles"]["default"]["max_new_tokens"],
+        do_sample=False,
+        temperature=0.0,
+        top_p=1.0,
+        max_new_tokens=min(10, cfg["profiles"]["default"].get("max_new_tokens", 128)),
     )
     txt = tok.decode(out[0], skip_special_tokens=True)
     stop_seqs = cfg["profiles"]["default"].get("stop_sequences", [])
+    # Prefer an explicit stop if present
+    if "END_OF_INSTRUCTIONS" not in stop_seqs:
+        stop_seqs = ["END_OF_INSTRUCTIONS"] + stop_seqs
     stop = stop_seqs[0] if stop_seqs else "\n"
     return txt.split("Output:")[-1].split(stop)[0].strip()
 
@@ -56,8 +62,15 @@ if __name__ == "__main__":
         torch_dtype=(torch.float16 if device == "cuda" else None),
     ).to(device).eval()
 
-    task_header = "[INSTRUCTIONS]\nPerform deterministic mapping from Input to Output."
-    constraints = "[CONSTRAINTS]\n- Output must be the exact canonical label."
+    task_header = "[INSTRUCTIONS]\nYou map country names to their capital cities."
+    constraints = "\n".join([
+        "[CONSTRAINTS]",
+        "- Output ONLY the capital city name on a single line; no extra words and no punctuation.",
+        "- Canonicalization: ASCII only (strip diacritics); Title Case (each word capitalized, others lowercase).",
+        "- If the input is unknown or ambiguous, output exactly: UNKNOWN",
+        "- Tokenization: Normalize Unicode (NFC). Do not use NBSP (non-breaking space).",
+        "- Determinism: follow the exemplar’s format exactly.",
+    ])
 
     with open(args.out, "w") as w:
         for nshot in args.shots:
