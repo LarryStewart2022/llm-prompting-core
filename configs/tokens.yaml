@@ -3,4 +3,4 @@ banned_whitespace: ["\u00A0"]
 candidate_delimiters:
   - "###"
 end_markers:
-  - "<END>"
+  - "END_OF_INSTRUCTIONS"

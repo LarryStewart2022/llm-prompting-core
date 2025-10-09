@@ -7,21 +7,21 @@ profiles:
     max_new_tokens: 128
     repetition_penalty: 1.0
     seed: 123
-    stop_sequences: ["\n\n### END", "<END>"]
+    stop_sequences: ["END_OF_INSTRUCTIONS"]
     strategies: ["nucleus"]
   deterministic:
     do_sample: false
     temperature: 0.0
     top_p: 1.0
-    max_new_tokens: 128
-    stop_sequences: ["\n\n### END", "<END>"]
+    max_new_tokens: 10
+    stop_sequences: ["END_OF_INSTRUCTIONS"]
   creative:
     do_sample: true
     temperature: 0.7
     top_p: 0.95
     top_k: 50
     max_new_tokens: 512
-    stop_sequences: ["\n\n### END", "<END>"]
+    stop_sequences: ["END_OF_INSTRUCTIONS"]
 notes: |
   Prefer nucleus (top-p) for open-ended tasks; greedy for deterministic tasks.
   After Module-0 sweep, overwrite with empirically best settings.
