@@ -1,0 +1,10 @@
+Test prompt for determinism validation.
+
+This is a simple prompt that should produce consistent outputs when using the deterministic profile.
+
+Expected behavior:
+- Deterministic profile: identical outputs across seeds
+- Default profile: similar but potentially varied outputs  
+- Creative profile: more diverse outputs
+
+Please respond with a single word: "PASS"
