@@ -8,7 +8,7 @@ guard:
 
 # Reproduce Module 3 ICL experiment
 reproduce-module3:
-	python scripts/run_icl_ablation.py --profile deterministic --seeds 1 2 3 4 5
+	python scripts/run_icl_ablation.py --model EleutherAI/pythia-410m --device cpu --max_samples 50 --seeds 1 2 3 4 5
 	python scripts/analyze_module3.py
 	python ci/guard_icl_policy.py --path results/module3/icl_summary.json
 
@@ -54,6 +54,20 @@ clean:
 # Install dependencies
 install:
 	pip install -r env/requirements.txt
+
+# Ablate exemplars and print mini table (0-shot vs 1-shot vs 2-shot)
+ablate-exemplars:
+	python tools/ablate_exemplars.py --mode one --seeds 42 43 44 45 46 --out results/module3
+
+# Golden bundle for Module 3
+golden-module3:
+	mkdir -p releases/golden-module3
+	cp prompts/skeleton.txt releases/golden-module3/
+	cp configs/decoding.yaml releases/golden-module3/
+	cp configs/tokens.yaml releases/golden-module3/
+	cp results/module3/icl_runs.jsonl releases/golden-module3/ || true
+	cp results/module3/icl_summary.json releases/golden-module3/ || true
+
 
 # Help
 help:

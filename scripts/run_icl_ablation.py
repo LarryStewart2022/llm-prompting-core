@@ -46,6 +46,8 @@ if __name__ == "__main__":
     ap.add_argument("--seeds", nargs="+", type=int, default=[1,2,3,4,5])
     ap.add_argument("--out", default="results/module3/icl_runs.jsonl")
     ap.add_argument("--end_marker", default="")
+    ap.add_argument("--device", choices=["auto", "cpu", "cuda"], default="auto")
+    ap.add_argument("--max_samples", type=int, default=0, help="Limit number of dev examples (0 = all)")
     args = ap.parse_args()
 
     import yaml
@@ -53,9 +55,16 @@ if __name__ == "__main__":
     Path(args.out).parent.mkdir(parents=True, exist_ok=True)
 
     dev = [json.loads(l) for l in open(args.dev) if l.strip()]
+    if args.max_samples and args.max_samples > 0:
+        dev = dev[: args.max_samples]
     exs = [json.loads(l) for l in open(args.exemplars) if l.strip()]
 
-    device = "cuda" if torch.cuda.is_available() else "cpu"
+    if args.device == "cpu":
+        device = "cpu"
+    elif args.device == "cuda":
+        device = "cuda" if torch.cuda.is_available() else "cpu"
+    else:
+        device = "cuda" if torch.cuda.is_available() else "cpu"
     tok = AutoTokenizer.from_pretrained(args.model, use_fast=True)
     mdl = AutoModelForCausalLM.from_pretrained(
         args.model,
