@@ -8,8 +8,9 @@ guard:
 
 # Reproduce Module 3 ICL experiment
 reproduce-module3:
-	python scripts/run_icl_ablation.py --model EleutherAI/pythia-410m --device cpu --max_samples 50 --seeds 1 2 3 4 5
-	python scripts/analyze_module3.py
+	rm -f results/module3/icl_runs.jsonl results/module3/icl_summary.json || true
+	python scripts/run_icl_ablation.py --model EleutherAI/pythia-410m --device cpu --max_samples 50 --seeds 1 2 3 4 5 --end_marker END_OF_INSTRUCTIONS
+	python scripts/analyze_module3.py --runs results/module3/icl_runs.jsonl --out results/module3/icl_summary.json
 	python ci/guard_icl_policy.py --path results/module3/icl_summary.json
 
 # Run determinism smoke test
