@@ -1,0 +1,12 @@
+seed,accuracy,config
+1,0.002,zero_shot
+2,0.002,zero_shot
+3,0.002,zero_shot
+4,0.002,zero_shot
+5,0.002,zero_shot
+1,0.058,one_shot_germany
+2,0.058,one_shot_germany
+3,0.058,one_shot_germany
+4,0.058,one_shot_germany
+5,0.058,one_shot_germany
+1,0.042,two_shot_germany_italy
