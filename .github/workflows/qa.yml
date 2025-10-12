@@ -94,4 +94,19 @@ jobs:
     - name: Run Test Suite
       run: |
         python -m pytest tests/test_guard.py -v
+        python -m pytest tests/test_stop_tokens.py -v
       continue-on-error: false
+
+  outputs-validate:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.11'
+    - name: Validate sample outputs format
+      run: |
+        echo UNKNOWN > artifacts/sample_1.out
+        echo Title Case > artifacts/sample_2.out
+        python tools/validate_outputs.py "artifacts/*.out"
