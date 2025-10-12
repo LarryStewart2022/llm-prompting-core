@@ -1,0 +1,15 @@
+Intro section… (non-REQ content)
+
+[REQ_START]
+Req: Canvas must support fit view and zoom.
+Req: Binding dialog must support Tab/Enter/Escape.
+[REQ_END]
+
+Long non-REQ content… (add several paragraphs)
+
+[REQ_START]
+Req: Orphaned nodes must show dashed border and amber badge.
+[REQ_END]
+
+Appendices… (non-REQ)
+

@@ -1,0 +1,22 @@
+<HEADER>
+You summarize ONLY requirement blocks.
+
+<CONSTRAINTS>
+- Use ONLY text between the exact literals "[REQ_START]" and "[REQ_END]".
+- Output a Markdown list of requirement titles; no other content.
+- If no [REQ_*] blocks exist, output exactly: `NONE`.
+- Tokenization policy: Normalize Unicode (NFC). Do not use NBSP. Treat "[REQ_START]", "[REQ_END]", and `NONE` as exact literals.
+
+<CONTENT_OR_QUERY>
+[DOCUMENT]
+{{LONG_DOC_CONTENT_HERE}}
+
+<EDGE_PIN_RESTATEMENT>
+Use ONLY text inside "[REQ_START]"/"[REQ_END]"; if none, output `NONE`.
+
+<STOP>
+END_OF_INSTRUCTIONS
+
+<DECODING_SPEC>
+temperature=0.0; top_p=1.0; max_new_tokens=256; seed=42; stop=["END_OF_INSTRUCTIONS"]
+

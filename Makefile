@@ -69,6 +69,16 @@ golden-module3:
 	cp results/module3/icl_runs.jsonl releases/golden-module3/ || true
 	cp results/module3/icl_summary.json releases/golden-module3/ || true
 
+# Module 4 — Long-Context REQ Extraction
+lab-longctx:
+	python tools/run_longctx.py --prompt prompts/longctx/optimized_zero_shot.txt --doc data/longctx/dev.txt --seeds 42 43 44 45 46 --out results/module4/opt
+	python tools/validate_longctx.py "results/module4/opt/out_seed*.out"
+
+sweep-position:
+	python tools/run_longctx.py --prompt prompts/longctx/mid_variant.txt --doc data/longctx/dev.txt --seeds 42 43 44 45 46 --out results/module4/mid
+	python tools/validate_longctx.py "results/module4/mid/out_seed*.out"
+	python tools/aggregate_longctx.py --opt results/module4/opt --mid results/module4/mid --out results/module4/pos_sweep.json
+
 
 # Help
 help:
