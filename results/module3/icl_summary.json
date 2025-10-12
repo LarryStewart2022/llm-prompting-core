@@ -3,37 +3,25 @@
     {
       "nshot": 0,
       "order": [],
-      "mean_acc": 0.002,
-      "stdev_acc": 0.004,
-      "n_seeds": 5
+      "mean_acc": 0.0,
+      "stdev_acc": 0.0,
+      "n_seeds": 3
     },
     {
       "nshot": 1,
       "order": [
-        "Germany"
+        "<Country>"
       ],
-      "mean_acc": 0.05800000000000001,
-      "stdev_acc": 0.007483314773547883,
-      "n_seeds": 5
-    },
-    {
-      "nshot": 2,
-      "order": [
-        "Germany",
-        "Italy"
-      ],
-      "mean_acc": 0.041666666666666664,
+      "mean_acc": 0.0,
       "stdev_acc": 0.0,
-      "n_seeds": 1
+      "n_seeds": 3
     }
   ],
   "best": {
-    "nshot": 1,
-    "order": [
-      "Germany"
-    ],
-    "mean_acc": 0.05800000000000001,
-    "stdev_acc": 0.007483314773547883,
-    "n_seeds": 5
+    "nshot": 0,
+    "order": [],
+    "mean_acc": 0.0,
+    "stdev_acc": 0.0,
+    "n_seeds": 3
   }
 }
