@@ -1,4 +1,5 @@
 # Module 3 — In-Context Learning (ICL) Ablations
+> **Decision:** Adopt **zero-shot** prompt for Module 3. With format-first constraints (ASCII-only, NFC, no-NBSP, one-line Title Case, `UNKNOWN` fallback) and edge-pin restatement under deterministic decoding, **policy-only** exemplars produced **no measurable uplift** in a screening run (10×3; Δ≈0 pp). Per course policy, exemplars are **omitted** unless ablation-positive (Δ ≥ 10 pp with CI>0). Release bundle includes prompts, summary, and manifest with profile/seed parameters.
 
 **Model:** EleutherAI/pythia-410m  
 **Decoding (default):** do_sample=true, temperature=0.2, top_p=1.0, max_new_tokens=128, stop=["\n\n### END", "<END>"]  
