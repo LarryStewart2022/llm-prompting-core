@@ -11,9 +11,11 @@ def render_prompt(task_header, constraints, exemplars, x, end_marker):
         lines.append("### EXAMPLES")
         for e in exemplars:
             lines.append(f"Input: {e['input']}\nOutput: {e['label']}")
-    lines += ["### QUERY", f"Input: {x}", "Output:"]
-    # Edge pin: restate the single most critical constraint near the end
-    lines.append("Output ONLY the capital city name (ASCII, Title Case), or UNKNOWN.")
+    lines += ["### QUERY", f"Input: {x}"]
+    # Edge pin: restate the single most critical constraint just before output
+    lines.append("### EDGE-PIN")
+    lines.append("Output exactly one line (ASCII-only, Title Case; no punctuation) OR `UNKNOWN`.")
+    lines.append("Output:")
     if end_marker:
         lines.append(end_marker)
     return "\n".join(lines)
@@ -46,6 +48,8 @@ if __name__ == "__main__":
     ap.add_argument("--seeds", nargs="+", type=int, default=[1,2,3,4,5])
     ap.add_argument("--out", default="results/module3/icl_runs.jsonl")
     ap.add_argument("--end_marker", default="")
+    ap.add_argument("--exemplar_mode", choices=["file", "policy1", "policy2"], default="file",
+                    help="Use exemplars from file or synthetic policy-only exemplars")
     ap.add_argument("--device", choices=["auto", "cpu", "cuda"], default="auto")
     ap.add_argument("--max_samples", type=int, default=0, help="Limit number of dev examples (0 = all)")
     args = ap.parse_args()
@@ -58,6 +62,14 @@ if __name__ == "__main__":
     if args.max_samples and args.max_samples > 0:
         dev = dev[: args.max_samples]
     exs = [json.loads(l) for l in open(args.exemplars) if l.strip()]
+    # Override with policy-only exemplars if requested
+    if args.exemplar_mode == "policy1":
+        exs = [{"input": "<Country>", "label": "UNKNOWN"}]
+    elif args.exemplar_mode == "policy2":
+        exs = [
+            {"input": "<Country>", "label": "UNKNOWN"},
+            {"input": "South Africa", "label": "UNKNOWN"},
+        ]
 
     if args.device == "cpu":
         device = "cpu"
