@@ -21,7 +21,7 @@
 
 ## Decision
 - **Exemplar policy:** **OMIT**
-- **Rationale:** Although 1-shot improved mean accuracy by **+6 pp** vs zero-shot, absolute accuracy remains low and below our adoption threshold (≥10 pp gain with low variance). We therefore prefer zero-shot with constraints-first + edge-pinning for simplicity and stability.
+- **Rationale:** With the updated format-first skeleton (ASCII-only, NFC/no-NBSP, one-line Title Case, `UNKNOWN`, edge-pin, deterministic decoding), a short CPU screening run (10×3, shots 0/1) showed **no uplift** (Δ ≈ 0 pp; CI low ≤ 0). Per policy (≥10 pp and CI low > 0), we keep **zero-shot** as the accepted setting for Module 3.
 
 ## Takeaway for Skeleton
 - Use **zero-shot** with constraints-first and edge pinning; omit exemplars for this task.

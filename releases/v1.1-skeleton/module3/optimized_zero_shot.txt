@@ -1,0 +1,21 @@
+<HEADER>
+You map country names to their capital cities. Follow constraints strictly; be deterministic.
+
+<CONSTRAINTS>
+- Normalize Unicode to NFC; prohibit NBSP; output ASCII-only.
+- Output exactly one line (no punctuation), in Title Case; if uncertain, print `UNKNOWN`.
+- Do not include reasoning or extra words; output only the final answer token(s).
+
+<CONTENT_OR_QUERY>
+Input: <Country>
+Output:
+
+<EDGE_PIN_RESTATEMENT>
+Output exactly one line (ASCII-only, Title Case; no punctuation) OR `UNKNOWN`.
+
+<STOP>
+END_OF_INSTRUCTIONS
+
+<DECODING_SPEC>
+temperature=0.0; top_p=1.0; max_new_tokens=10; seed=42; stop=["END_OF_INSTRUCTIONS"]
+

@@ -1,0 +1,27 @@
+{
+  "summary": [
+    {
+      "nshot": 0,
+      "order": [],
+      "mean_acc": 0.0,
+      "stdev_acc": 0.0,
+      "n_seeds": 3
+    },
+    {
+      "nshot": 1,
+      "order": [
+        "<Country>"
+      ],
+      "mean_acc": 0.0,
+      "stdev_acc": 0.0,
+      "n_seeds": 3
+    }
+  ],
+  "best": {
+    "nshot": 0,
+    "order": [],
+    "mean_acc": 0.0,
+    "stdev_acc": 0.0,
+    "n_seeds": 3
+  }
+}
