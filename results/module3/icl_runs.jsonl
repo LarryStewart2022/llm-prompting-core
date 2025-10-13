@@ -8,6 +8,46 @@
 {"id": "ex-0008", "nshot": 0, "order": [], "seed": 1, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
 {"id": "ex-0009", "nshot": 0, "order": [], "seed": 1, "input": "Morocco", "label": "Rabat", "pred": ""}
 {"id": "ex-0010", "nshot": 0, "order": [], "seed": 1, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 0, "order": [], "seed": 1, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 0, "order": [], "seed": 1, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 0, "order": [], "seed": 1, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 0, "order": [], "seed": 1, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 0, "order": [], "seed": 1, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 0, "order": [], "seed": 1, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 0, "order": [], "seed": 1, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 0, "order": [], "seed": 1, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 0, "order": [], "seed": 1, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 0, "order": [], "seed": 1, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 0, "order": [], "seed": 1, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 0, "order": [], "seed": 1, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 0, "order": [], "seed": 1, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 0, "order": [], "seed": 1, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 0, "order": [], "seed": 1, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 0, "order": [], "seed": 1, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 0, "order": [], "seed": 1, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 0, "order": [], "seed": 1, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 0, "order": [], "seed": 1, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 0, "order": [], "seed": 1, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 0, "order": [], "seed": 1, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 0, "order": [], "seed": 1, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 0, "order": [], "seed": 1, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 0, "order": [], "seed": 1, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 0, "order": [], "seed": 1, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 0, "order": [], "seed": 1, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 0, "order": [], "seed": 1, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 0, "order": [], "seed": 1, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 0, "order": [], "seed": 1, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 0, "order": [], "seed": 1, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 0, "order": [], "seed": 1, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 0, "order": [], "seed": 1, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 0, "order": [], "seed": 1, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 0, "order": [], "seed": 1, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 0, "order": [], "seed": 1, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 0, "order": [], "seed": 1, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 0, "order": [], "seed": 1, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 0, "order": [], "seed": 1, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 0, "order": [], "seed": 1, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 0, "order": [], "seed": 1, "input": "Chile", "label": "Santiago", "pred": ""}
 {"id": "ex-0001", "nshot": 0, "order": [], "seed": 2, "input": "Israel", "label": "Jerusalem", "pred": ""}
 {"id": "ex-0002", "nshot": 0, "order": [], "seed": 2, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
 {"id": "ex-0003", "nshot": 0, "order": [], "seed": 2, "input": "Japan", "label": "Tokyo", "pred": ""}
@@ -18,6 +58,46 @@
 {"id": "ex-0008", "nshot": 0, "order": [], "seed": 2, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
 {"id": "ex-0009", "nshot": 0, "order": [], "seed": 2, "input": "Morocco", "label": "Rabat", "pred": ""}
 {"id": "ex-0010", "nshot": 0, "order": [], "seed": 2, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 0, "order": [], "seed": 2, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 0, "order": [], "seed": 2, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 0, "order": [], "seed": 2, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 0, "order": [], "seed": 2, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 0, "order": [], "seed": 2, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 0, "order": [], "seed": 2, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 0, "order": [], "seed": 2, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 0, "order": [], "seed": 2, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 0, "order": [], "seed": 2, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 0, "order": [], "seed": 2, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 0, "order": [], "seed": 2, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 0, "order": [], "seed": 2, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 0, "order": [], "seed": 2, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 0, "order": [], "seed": 2, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 0, "order": [], "seed": 2, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 0, "order": [], "seed": 2, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 0, "order": [], "seed": 2, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 0, "order": [], "seed": 2, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 0, "order": [], "seed": 2, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 0, "order": [], "seed": 2, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 0, "order": [], "seed": 2, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 0, "order": [], "seed": 2, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 0, "order": [], "seed": 2, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 0, "order": [], "seed": 2, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 0, "order": [], "seed": 2, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 0, "order": [], "seed": 2, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 0, "order": [], "seed": 2, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 0, "order": [], "seed": 2, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 0, "order": [], "seed": 2, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 0, "order": [], "seed": 2, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 0, "order": [], "seed": 2, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 0, "order": [], "seed": 2, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 0, "order": [], "seed": 2, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 0, "order": [], "seed": 2, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 0, "order": [], "seed": 2, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 0, "order": [], "seed": 2, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 0, "order": [], "seed": 2, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 0, "order": [], "seed": 2, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 0, "order": [], "seed": 2, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 0, "order": [], "seed": 2, "input": "Chile", "label": "Santiago", "pred": ""}
 {"id": "ex-0001", "nshot": 0, "order": [], "seed": 3, "input": "Israel", "label": "Jerusalem", "pred": ""}
 {"id": "ex-0002", "nshot": 0, "order": [], "seed": 3, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
 {"id": "ex-0003", "nshot": 0, "order": [], "seed": 3, "input": "Japan", "label": "Tokyo", "pred": ""}
@@ -28,33 +108,893 @@
 {"id": "ex-0008", "nshot": 0, "order": [], "seed": 3, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
 {"id": "ex-0009", "nshot": 0, "order": [], "seed": 3, "input": "Morocco", "label": "Rabat", "pred": ""}
 {"id": "ex-0010", "nshot": 0, "order": [], "seed": 3, "input": "Ireland ", "label": "Dublin", "pred": ""}
-{"id": "ex-0001", "nshot": 1, "order": ["<Country>"], "seed": 1, "input": "Israel", "label": "Jerusalem", "pred": ""}
-{"id": "ex-0002", "nshot": 1, "order": ["<Country>"], "seed": 1, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
-{"id": "ex-0003", "nshot": 1, "order": ["<Country>"], "seed": 1, "input": "Japan", "label": "Tokyo", "pred": ""}
-{"id": "ex-0004", "nshot": 1, "order": ["<Country>"], "seed": 1, "input": "ALGERIA", "label": "Algiers", "pred": ""}
-{"id": "ex-0005", "nshot": 1, "order": ["<Country>"], "seed": 1, "input": "Denmark", "label": "Copenhagen", "pred": ""}
-{"id": "ex-0006", "nshot": 1, "order": ["<Country>"], "seed": 1, "input": "Norway", "label": "Oslo", "pred": ""}
-{"id": "ex-0007", "nshot": 1, "order": ["<Country>"], "seed": 1, "input": "turkey", "label": "Ankara", "pred": ""}
-{"id": "ex-0008", "nshot": 1, "order": ["<Country>"], "seed": 1, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
-{"id": "ex-0009", "nshot": 1, "order": ["<Country>"], "seed": 1, "input": "Morocco", "label": "Rabat", "pred": ""}
-{"id": "ex-0010", "nshot": 1, "order": ["<Country>"], "seed": 1, "input": "Ireland ", "label": "Dublin", "pred": ""}
-{"id": "ex-0001", "nshot": 1, "order": ["<Country>"], "seed": 2, "input": "Israel", "label": "Jerusalem", "pred": ""}
-{"id": "ex-0002", "nshot": 1, "order": ["<Country>"], "seed": 2, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
-{"id": "ex-0003", "nshot": 1, "order": ["<Country>"], "seed": 2, "input": "Japan", "label": "Tokyo", "pred": ""}
-{"id": "ex-0004", "nshot": 1, "order": ["<Country>"], "seed": 2, "input": "ALGERIA", "label": "Algiers", "pred": ""}
-{"id": "ex-0005", "nshot": 1, "order": ["<Country>"], "seed": 2, "input": "Denmark", "label": "Copenhagen", "pred": ""}
-{"id": "ex-0006", "nshot": 1, "order": ["<Country>"], "seed": 2, "input": "Norway", "label": "Oslo", "pred": ""}
-{"id": "ex-0007", "nshot": 1, "order": ["<Country>"], "seed": 2, "input": "turkey", "label": "Ankara", "pred": ""}
-{"id": "ex-0008", "nshot": 1, "order": ["<Country>"], "seed": 2, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
-{"id": "ex-0009", "nshot": 1, "order": ["<Country>"], "seed": 2, "input": "Morocco", "label": "Rabat", "pred": ""}
-{"id": "ex-0010", "nshot": 1, "order": ["<Country>"], "seed": 2, "input": "Ireland ", "label": "Dublin", "pred": ""}
-{"id": "ex-0001", "nshot": 1, "order": ["<Country>"], "seed": 3, "input": "Israel", "label": "Jerusalem", "pred": ""}
-{"id": "ex-0002", "nshot": 1, "order": ["<Country>"], "seed": 3, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
-{"id": "ex-0003", "nshot": 1, "order": ["<Country>"], "seed": 3, "input": "Japan", "label": "Tokyo", "pred": ""}
-{"id": "ex-0004", "nshot": 1, "order": ["<Country>"], "seed": 3, "input": "ALGERIA", "label": "Algiers", "pred": ""}
-{"id": "ex-0005", "nshot": 1, "order": ["<Country>"], "seed": 3, "input": "Denmark", "label": "Copenhagen", "pred": ""}
-{"id": "ex-0006", "nshot": 1, "order": ["<Country>"], "seed": 3, "input": "Norway", "label": "Oslo", "pred": ""}
-{"id": "ex-0007", "nshot": 1, "order": ["<Country>"], "seed": 3, "input": "turkey", "label": "Ankara", "pred": ""}
-{"id": "ex-0008", "nshot": 1, "order": ["<Country>"], "seed": 3, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
-{"id": "ex-0009", "nshot": 1, "order": ["<Country>"], "seed": 3, "input": "Morocco", "label": "Rabat", "pred": ""}
-{"id": "ex-0010", "nshot": 1, "order": ["<Country>"], "seed": 3, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 0, "order": [], "seed": 3, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 0, "order": [], "seed": 3, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 0, "order": [], "seed": 3, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 0, "order": [], "seed": 3, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 0, "order": [], "seed": 3, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 0, "order": [], "seed": 3, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 0, "order": [], "seed": 3, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 0, "order": [], "seed": 3, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 0, "order": [], "seed": 3, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 0, "order": [], "seed": 3, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 0, "order": [], "seed": 3, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 0, "order": [], "seed": 3, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 0, "order": [], "seed": 3, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 0, "order": [], "seed": 3, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 0, "order": [], "seed": 3, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 0, "order": [], "seed": 3, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 0, "order": [], "seed": 3, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 0, "order": [], "seed": 3, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 0, "order": [], "seed": 3, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 0, "order": [], "seed": 3, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 0, "order": [], "seed": 3, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 0, "order": [], "seed": 3, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 0, "order": [], "seed": 3, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 0, "order": [], "seed": 3, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 0, "order": [], "seed": 3, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 0, "order": [], "seed": 3, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 0, "order": [], "seed": 3, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 0, "order": [], "seed": 3, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 0, "order": [], "seed": 3, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 0, "order": [], "seed": 3, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 0, "order": [], "seed": 3, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 0, "order": [], "seed": 3, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 0, "order": [], "seed": 3, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 0, "order": [], "seed": 3, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 0, "order": [], "seed": 3, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 0, "order": [], "seed": 3, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 0, "order": [], "seed": 3, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 0, "order": [], "seed": 3, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 0, "order": [], "seed": 3, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 0, "order": [], "seed": 3, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 0, "order": [], "seed": 4, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 0, "order": [], "seed": 4, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 0, "order": [], "seed": 4, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 0, "order": [], "seed": 4, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 0, "order": [], "seed": 4, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 0, "order": [], "seed": 4, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 0, "order": [], "seed": 4, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 0, "order": [], "seed": 4, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 0, "order": [], "seed": 4, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 0, "order": [], "seed": 4, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 0, "order": [], "seed": 4, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 0, "order": [], "seed": 4, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 0, "order": [], "seed": 4, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 0, "order": [], "seed": 4, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 0, "order": [], "seed": 4, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 0, "order": [], "seed": 4, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 0, "order": [], "seed": 4, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 0, "order": [], "seed": 4, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 0, "order": [], "seed": 4, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 0, "order": [], "seed": 4, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 0, "order": [], "seed": 4, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 0, "order": [], "seed": 4, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 0, "order": [], "seed": 4, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 0, "order": [], "seed": 4, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 0, "order": [], "seed": 4, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 0, "order": [], "seed": 4, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 0, "order": [], "seed": 4, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 0, "order": [], "seed": 4, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 0, "order": [], "seed": 4, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 0, "order": [], "seed": 4, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 0, "order": [], "seed": 4, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 0, "order": [], "seed": 4, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 0, "order": [], "seed": 4, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 0, "order": [], "seed": 4, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 0, "order": [], "seed": 4, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 0, "order": [], "seed": 4, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 0, "order": [], "seed": 4, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 0, "order": [], "seed": 4, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 0, "order": [], "seed": 4, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 0, "order": [], "seed": 4, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 0, "order": [], "seed": 4, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 0, "order": [], "seed": 4, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 0, "order": [], "seed": 4, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 0, "order": [], "seed": 4, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 0, "order": [], "seed": 4, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 0, "order": [], "seed": 4, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 0, "order": [], "seed": 4, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 0, "order": [], "seed": 4, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 0, "order": [], "seed": 4, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 0, "order": [], "seed": 4, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 0, "order": [], "seed": 5, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 0, "order": [], "seed": 5, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 0, "order": [], "seed": 5, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 0, "order": [], "seed": 5, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 0, "order": [], "seed": 5, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 0, "order": [], "seed": 5, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 0, "order": [], "seed": 5, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 0, "order": [], "seed": 5, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 0, "order": [], "seed": 5, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 0, "order": [], "seed": 5, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 0, "order": [], "seed": 5, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 0, "order": [], "seed": 5, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 0, "order": [], "seed": 5, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 0, "order": [], "seed": 5, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 0, "order": [], "seed": 5, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 0, "order": [], "seed": 5, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 0, "order": [], "seed": 5, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 0, "order": [], "seed": 5, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 0, "order": [], "seed": 5, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 0, "order": [], "seed": 5, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 0, "order": [], "seed": 5, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 0, "order": [], "seed": 5, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 0, "order": [], "seed": 5, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 0, "order": [], "seed": 5, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 0, "order": [], "seed": 5, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 0, "order": [], "seed": 5, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 0, "order": [], "seed": 5, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 0, "order": [], "seed": 5, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 0, "order": [], "seed": 5, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 0, "order": [], "seed": 5, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 0, "order": [], "seed": 5, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 0, "order": [], "seed": 5, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 0, "order": [], "seed": 5, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 0, "order": [], "seed": 5, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 0, "order": [], "seed": 5, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 0, "order": [], "seed": 5, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 0, "order": [], "seed": 5, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 0, "order": [], "seed": 5, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 0, "order": [], "seed": 5, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 0, "order": [], "seed": 5, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 0, "order": [], "seed": 5, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 0, "order": [], "seed": 5, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 0, "order": [], "seed": 5, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 0, "order": [], "seed": 5, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 0, "order": [], "seed": 5, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 0, "order": [], "seed": 5, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 0, "order": [], "seed": 5, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 0, "order": [], "seed": 5, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 0, "order": [], "seed": 5, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 0, "order": [], "seed": 5, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 1, "order": ["Germany"], "seed": 1, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 1, "order": ["Germany"], "seed": 1, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 1, "order": ["Germany"], "seed": 1, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 1, "order": ["Germany"], "seed": 1, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 1, "order": ["Germany"], "seed": 2, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 1, "order": ["Germany"], "seed": 2, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 1, "order": ["Germany"], "seed": 2, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 1, "order": ["Germany"], "seed": 2, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 1, "order": ["Germany"], "seed": 3, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 1, "order": ["Germany"], "seed": 3, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 1, "order": ["Germany"], "seed": 3, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 1, "order": ["Germany"], "seed": 3, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 1, "order": ["Germany"], "seed": 4, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 1, "order": ["Germany"], "seed": 4, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 1, "order": ["Germany"], "seed": 4, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 1, "order": ["Germany"], "seed": 4, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 1, "order": ["Germany"], "seed": 5, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 1, "order": ["Germany"], "seed": 5, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 1, "order": ["Germany"], "seed": 5, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 1, "order": ["Germany"], "seed": 5, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 2, "order": ["Germany", "Italy"], "seed": 1, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 2, "order": ["Italy", "Germany"], "seed": 1, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 2, "order": ["Germany", "Italy"], "seed": 2, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 2, "order": ["Italy", "Germany"], "seed": 2, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 2, "order": ["Germany", "Italy"], "seed": 3, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 2, "order": ["Italy", "Germany"], "seed": 3, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 2, "order": ["Germany", "Italy"], "seed": 4, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 2, "order": ["Italy", "Germany"], "seed": 4, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 2, "order": ["Germany", "Italy"], "seed": 5, "input": "Chile", "label": "Santiago", "pred": ""}
+{"id": "ex-0001", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Israel", "label": "Jerusalem", "pred": ""}
+{"id": "ex-0002", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "NETHERLANDS", "label": "Amsterdam", "pred": ""}
+{"id": "ex-0003", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0004", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0005", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0006", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0007", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0008", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "SWITZERLAND", "label": "Bern", "pred": ""}
+{"id": "ex-0009", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Morocco", "label": "Rabat", "pred": ""}
+{"id": "ex-0010", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0011", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Nigeria ", "label": "Abuja", "pred": ""}
+{"id": "ex-0012", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "ALGERIA", "label": "Algiers", "pred": ""}
+{"id": "ex-0013", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0014", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "united kingdom", "label": "London", "pred": ""}
+{"id": "ex-0015", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "INDONESIA", "label": "Jakarta", "pred": ""}
+{"id": "ex-0016", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0017", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "germany", "label": "Berlin", "pred": ""}
+{"id": "ex-0018", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "GERMANY", "label": "Berlin", "pred": ""}
+{"id": "ex-0019", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0020", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0021", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Norway", "label": "Oslo", "pred": ""}
+{"id": "ex-0022", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Pakistan", "label": "Islamabad", "pred": ""}
+{"id": "ex-0023", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Saudi Arabia", "label": "Riyadh", "pred": ""}
+{"id": "ex-0024", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Japan", "label": "Tokyo", "pred": ""}
+{"id": "ex-0025", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Singapore", "label": "Singapore", "pred": ""}
+{"id": "ex-0026", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Hungary ", "label": "Budapest", "pred": ""}
+{"id": "ex-0027", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "ghana", "label": "Accra", "pred": ""}
+{"id": "ex-0028", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Egypt ", "label": "Cairo", "pred": ""}
+{"id": "ex-0029", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0030", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Thailand", "label": "Bangkok", "pred": ""}
+{"id": "ex-0031", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": " Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0032", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Turkey", "label": "Ankara", "pred": ""}
+{"id": "ex-0033", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "China", "label": "Beijing", "pred": ""}
+{"id": "ex-0034", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Indonesia", "label": "Jakarta", "pred": ""}
+{"id": "ex-0035", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0036", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "France ", "label": "Paris", "pred": ""}
+{"id": "ex-0037", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Tunisia ", "label": "Tunis", "pred": ""}
+{"id": "ex-0038", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Congo(DemocraticRepublic)", "label": "Kinshasa", "pred": ""}
+{"id": "ex-0039", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": " Austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0040", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Ethiopia", "label": "Addis Ababa", "pred": ""}
+{"id": "ex-0041", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Australia", "label": "Canberra", "pred": ""}
+{"id": "ex-0042", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0043", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "denmark", "label": "Copenhagen", "pred": ""}
+{"id": "ex-0044", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "austria", "label": "Vienna", "pred": ""}
+{"id": "ex-0045", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Greece", "label": "Athens", "pred": ""}
+{"id": "ex-0046", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Tunisia", "label": "Tunis", "pred": ""}
+{"id": "ex-0047", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": " Mexico", "label": "Mexico City", "pred": ""}
+{"id": "ex-0048", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Ireland ", "label": "Dublin", "pred": ""}
+{"id": "ex-0049", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "UnitedKingdom", "label": "London", "pred": ""}
+{"id": "ex-0050", "nshot": 2, "order": ["Italy", "Germany"], "seed": 5, "input": "Chile", "label": "Santiago", "pred": ""}
