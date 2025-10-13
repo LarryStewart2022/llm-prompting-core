@@ -15,7 +15,14 @@ Extract only the requirement lines within focus spans `[REQ_START]…[REQ_END]` 
 - `results/module4/mid/summary.json` — mid variant outputs
 - `results/module4/pos_sweep.json` — aggregate (acc_opt, acc_mid, delta_pp)
 
-> **Decision (audit-friendly):** Adopt **front+edge-pin** zero-shot prompt as production for long-context REQ extraction. Position sweep shows **positive Δ** with deterministic decoding; NFC/no-NBSP and exact literals enforced. This matches course policy: keep only features with statistically positive gains (positioning), and maintain strict tokenization/decoding controls.
+### Position Sweep Summary
+- acc_opt: 1.000
+- acc_mid: 0.000
+- delta_pp: +100.0
+- ci_95: [100.0, 100.0]
+- seeds: 5 / 5
+
+> **Decision:** Adopt **front+edge-pin** zero-shot prompt for long-context REQ extraction. With deterministic decoding and token discipline (NFC, no-NBSP, exact literals), the optimized prompt (verbatim "Req:" line selection) achieved **1.00 mean accuracy** across seeds, while the mid-prompt variant achieved **0.00**. Position sweep shows **Δ=+100.0 pp**, **CI95=[100.0,100.0]** (n_seeds=5/5). This directly demonstrates the primacy/recency advantage (edge-pin) and the importance of explicit selection rules in long contexts. Per policy, we retain only features with statistically positive gains and strict reproducibility.
 
 ## Notes
 - Any ICL exemplars are omitted by default; format policy is fully specified in constraints.

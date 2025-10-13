@@ -117,6 +117,37 @@ make reproduce-module3
 - Exemplars allowed only if Δ ≥ 10 pp AND 95% CI lower bound > 0
 - Current Module 3 result: **OMIT** exemplars (Δ = 5.6 pp < threshold)
 
+### Capstone — Production-Grade Submission
+
+**Choose one track**: mapping | longctx | agentic
+
+**Quick Start:**
+```powershell
+# Copy template
+cp -r capstone/template capstone/<your_id>
+
+# Fill in prompts and data, then run:
+make capstone-all TRACK=<mapping|longctx|agentic> STUDENT=<your_id>
+
+# Must print: ✅ [PASS] Capstone meets all acceptance criteria.
+```
+
+**Documentation:**
+- **Overview**: `capstone/README.md` — Tracks, acceptance thresholds, Gates 0-7
+- **Quick Reference**: `capstone/QUICK_REFERENCE.md` — Student cheat sheet
+- **Deployment**: `CAPSTONE_SUMMARY.md` — Complete framework documentation
+- **Example**: `releases/v1.1-skeleton/module4/` — Passing longctx submission (Δ=+100 pp)
+
+**Tooling:**
+- `tools/capstone_run.py` — Universal runner (baseline + optimized across seeds)
+- `tools/capstone_score.py` — Track-specific scoring (exact-match or schema validation)
+- `tools/capstone_guard.py` — Acceptance gate enforcer (Gates 0-7 + evidence)
+
+**Acceptance Criteria:**
+- **Mapping**: Δ ≥ 10 pp vs baseline, CI95 lower bound > 0, all Gates 0-7 PASS
+- **Longctx**: Δ > 0 (front+edge > mid), CI95 lower bound > 0, all Gates 0-7 PASS
+- **Agentic**: 100% schema-valid outputs, all Gates 0-7 PASS
+
 ### Notes
 - GPU runs: use your CUDA-enabled conda environment and set `torch_dtype=float16` (already supported in scripts). Limit `max_new_tokens` (64–128) for speed.
 - Module 1 may yield diffuse commitment on small checkpoints; policies (constraints-first + edge pinning) remain valid even without a single causal layer.

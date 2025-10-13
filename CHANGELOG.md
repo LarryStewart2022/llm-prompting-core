@@ -12,6 +12,8 @@ All notable changes to this project will be documented in this file.
 - **QA Tools**: Determinism smoke tests, profile validation, and ICL guard policy
 - **CI/CD**: GitHub Actions workflow for automated QA checks
 - **Reproducibility**: Results manifest, prompt variants tracking, and seed tables
+- **Module 3**: Adopted zero-shot format-first prompt with policy-only exemplars; Δ≈0 pp observed; zero-shot accepted per ICL guard policy
+- **Module 4**: Adopted **front+edge-pin** zero-shot; Δ=+100 pp (CI95=[100,100]) on long-context REQ extraction; NFC/no-NBSP and exact literals enforced; mid-prompt variant fails
 
 ### Changed
 - **Prompt Skeleton**: Enhanced constraint reinforcement in EDGE-PIN section
