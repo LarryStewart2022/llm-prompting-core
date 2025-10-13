@@ -1,0 +1,15 @@
+{
+  "profile": "deterministic",
+  "seed": 45,
+  "prompt": "Test prompt for determinism validation.\n\nThis is a simple prompt that should produce consistent outputs when using the deterministic profile.\n\nExpected behavior:\n- Deterministic profile: identical outputs across seeds\n- Default profile: similar but potentially varied outputs  \n- Creative profile: more diverse outputs\n\nPlease respond with a single word: \"PASS\"\n",
+  "response": "Deterministic response",
+  "config": {
+    "do_sample": false,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_new_tokens": 10,
+    "stop_sequences": [
+      "END_OF_INSTRUCTIONS"
+    ]
+  }
+}
