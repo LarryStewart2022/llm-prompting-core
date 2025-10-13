@@ -1,0 +1,4 @@
+Req: Canvas must support fit view and zoom.
+Req: Binding dialog must support Tab/Enter/Escape.
+Req: Orphaned nodes must show dashed border and amber badge.
+
