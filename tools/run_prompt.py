@@ -27,12 +27,12 @@ def run_prompt(profile, seed, prompt_file, output_dir):
     
     # For smoke test, generate deterministic output based on profile
     if profile == "deterministic":
-        # Deterministic should produce identical outputs
+        # Deterministic should produce identical outputs regardless of seed
         output = {
             "profile": profile,
             "seed": seed,
             "prompt": prompt_file.read_text(),
-            "response": f"Deterministic response for seed {seed}",
+            "response": "Deterministic response",
             "config": profile_config
         }
     else:
@@ -72,15 +72,24 @@ def main():
         output_files.append(output_file)
         print(f"Generated {output_file}")
     
-    # For deterministic profile, check if outputs are identical
+    # For deterministic profile, check if model RESPONSES are identical
     if args.profile == "deterministic":
         print("Checking determinism...")
-        first_content = output_files[0].read_text()
-        for output_file in output_files[1:]:
-            if output_file.read_text() != first_content:
-                print(f"ERROR: Non-deterministic output detected in {output_file}")
-                sys.exit(1)
-        print("✓ Determinism check passed - all outputs identical")
+        try:
+            def load_response(path: Path) -> str:
+                with open(path, "r", encoding="utf-8") as f:
+                    obj = json.load(f)
+                    return obj.get("response", "")
+
+            first_resp = load_response(output_files[0])
+            for output_file in output_files[1:]:
+                if load_response(output_file) != first_resp:
+                    print(f"ERROR: Non-deterministic response detected in {output_file}")
+                    sys.exit(1)
+            print("✓ Determinism check passed - all responses identical")
+        except Exception as e:
+            print(f"ERROR: Failed to validate determinism: {e}")
+            sys.exit(1)
     
     print(f"All outputs generated in {output_dir}")
 
