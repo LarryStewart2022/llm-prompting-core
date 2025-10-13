@@ -1,45 +1,54 @@
 #!/usr/bin/env python3
 from __future__ import annotations
-import argparse, json, pathlib
+import argparse, json, pathlib, math
 
 
-def read_summary(dirpath: pathlib.Path) -> dict:
-    sj = dirpath / "summary.json"
-    return json.loads(sj.read_text(encoding="utf-8")) if sj.exists() else {}
+def load_scored(p: pathlib.Path) -> dict:
+    return json.loads(p.read_text(encoding="utf-8"))
 
 
-def score_outputs(dirpath: pathlib.Path) -> float:
-    outs = sorted(dirpath.glob("out_seed*.out"))
-    if not outs:
-        return 0.0
-    valid = sum(1 for _ in outs)
-    return valid / len(outs)
+def mean_and_se(per_seed: list[dict]) -> tuple[float, float, int]:
+    accs = [r["acc"] for r in per_seed]
+    n = len(accs)
+    m = sum(accs) / max(1, n)
+    if n <= 1:
+        return (m, float("nan"), n)
+    var = sum((a - m) ** 2 for a in accs) / (n - 1)
+    se = math.sqrt(var / n)
+    return (m, se, n)
+
+
+def ci95(mean_pp: float, se_pp: float, n: int) -> tuple[float, float]:
+    t = 2.776 if n <= 30 else 1.96
+    hw = t * se_pp
+    return (mean_pp - hw, mean_pp + hw)
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--opt", required=True, help="Optimized (front+edge-pin) out dir")
-    ap.add_argument("--mid", required=True, help="Mid-variant out dir")
-    ap.add_argument("--out", required=True, help="Path to write pos_sweep.json")
+    ap.add_argument("--opt_scored", required=True, help="results/module4/opt/scored.json")
+    ap.add_argument("--mid_scored", required=True, help="results/module4/mid/scored.json")
+    ap.add_argument("--out", required=True, help="results/module4/pos_sweep.json")
     args = ap.parse_args()
 
-    opt_dir = pathlib.Path(args.opt).resolve()
-    mid_dir = pathlib.Path(args.mid).resolve()
-    outp = pathlib.Path(args.out).resolve()
+    opt = load_scored(pathlib.Path(args.opt_scored).resolve())
+    mid = load_scored(pathlib.Path(args.mid_scored).resolve())
 
-    acc_opt = score_outputs(opt_dir)
-    acc_mid = score_outputs(mid_dir)
+    m_opt, se_opt, n_opt = mean_and_se(opt["per_seed"])
+    m_mid, se_mid, n_mid = mean_and_se(mid["per_seed"])
 
-    delta = (acc_opt - acc_mid) * 100.0
-    result = {
-        "acc_opt": acc_opt,
-        "acc_mid": acc_mid,
-        "delta_pp": delta,
-        "opt_summary": read_summary(opt_dir),
-        "mid_summary": read_summary(mid_dir),
+    delta = (m_opt - m_mid) * 100.0
+    se_delta = math.sqrt((se_opt ** 2 if not math.isnan(se_opt) else 0) + (se_mid ** 2 if not math.isnan(se_mid) else 0)) * 100.0
+    lo, hi = ci95(delta, se_delta, min(n_opt, n_mid))
+
+    out = {
+        "acc_opt": m_opt, "acc_mid": m_mid,
+        "delta_pp": delta, "ci_95": {"lo": lo, "hi": hi},
+        "n_seeds_opt": n_opt, "n_seeds_mid": n_mid,
+        "opt": opt, "mid": mid,
     }
-    outp.write_text(json.dumps(result, indent=2), encoding="utf-8")
-    print(f"[ok] wrote {outp}  Δ={delta:.2f} pp")
+    pathlib.Path(args.out).write_text(json.dumps(out, indent=2), encoding="utf-8")
+    print(f"[ok] Δ={delta:.2f} pp  CI95=[{lo:.2f},{hi:.2f}]  seeds={n_opt}/{n_mid}")
     return 0
 
 

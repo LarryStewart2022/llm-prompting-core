@@ -77,7 +77,12 @@ lab-longctx:
 sweep-position:
 	python tools/run_longctx.py --prompt prompts/longctx/mid_variant.txt --doc data/longctx/dev.txt --seeds 42 43 44 45 46 --out results/module4/mid
 	python tools/validate_longctx.py "results/module4/mid/out_seed*.out"
-	python tools/aggregate_longctx.py --opt results/module4/opt --mid results/module4/mid --out results/module4/pos_sweep.json
+	$(MAKE) score-longctx
+	python tools/aggregate_longctx.py --opt_scored results/module4/opt/scored.json --mid_scored results/module4/mid/scored.json --out results/module4/pos_sweep.json
+
+score-longctx:
+	python tools/score_longctx.py --dir results/module4/opt --gold data/longctx/gold.txt --out results/module4/opt/scored.json
+	python tools/score_longctx.py --dir results/module4/mid --gold data/longctx/gold.txt --out results/module4/mid/scored.json
 
 
 # Help
