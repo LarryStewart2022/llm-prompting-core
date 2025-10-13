@@ -16,17 +16,7 @@ reproduce-module3:
 # Run determinism smoke test
 test-determinism:
 	python tools/run_prompt.py --profile deterministic --seeds 42 43 44 45 46 --prompt tests/inputs/ping.txt
-	@echo "Checking determinism..."
-	@if [ -d artifacts/deterministic ]; then \
-		first_file=$$(ls artifacts/deterministic/seed_*.json | head -1); \
-		for file in artifacts/deterministic/seed_*.json; do \
-			if ! diff -q "$$first_file" "$$file" >/dev/null 2>&1; then \
-				echo "ERROR: Non-deterministic output detected in $$file"; \
-				exit 1; \
-			fi; \
-		done; \
-		echo "✓ Determinism check passed - all outputs identical"; \
-	fi
+	python tools/check_determinism.py --glob "artifacts/deterministic/seed_*.json" --key response
 
 # Validate profile configurations
 validate-profiles:
@@ -84,6 +74,17 @@ score-longctx:
 	python tools/score_longctx.py --dir results/module4/opt --gold data/longctx/gold.txt --out results/module4/opt/scored.json
 	python tools/score_longctx.py --dir results/module4/mid --gold data/longctx/gold.txt --out results/module4/mid/scored.json
 
+# Capstone — Production-grade submission
+capstone-run:
+	python tools/capstone_run.py --track $(TRACK) --dir capstone/$(STUDENT) --profile deterministic --seeds 42 43 44 45 46
+
+capstone-score:
+	python tools/capstone_score.py --track $(TRACK) --dir capstone/$(STUDENT)
+
+capstone-guard:
+	python tools/capstone_guard.py --track $(TRACK) --dir capstone/$(STUDENT)
+
+capstone-all: capstone-run capstone-score capstone-guard
 
 # Help
 help:
@@ -96,5 +97,12 @@ help:
 	@echo "  test-helm         - Test HELM integration"
 	@echo "  test-mmlu         - Test MMLU integration"
 	@echo "  qa                - Run all QA tests"
+	@echo "  lab-longctx       - Run Module 4 optimized prompt"
+	@echo "  sweep-position    - Run Module 4 position sweep"
+	@echo "  score-longctx     - Score Module 4 outputs"
+	@echo "  capstone-run      - Run capstone (TRACK=mapping|longctx|agentic STUDENT=<id>)"
+	@echo "  capstone-score    - Score capstone (TRACK=... STUDENT=...)"
+	@echo "  capstone-guard    - Check capstone gates and acceptance (TRACK=... STUDENT=...)"
+	@echo "  capstone-all      - Run, score, and guard capstone"
 	@echo "  clean             - Clean artifacts and temp files"
 	@echo "  install           - Install dependencies"
