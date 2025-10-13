@@ -153,3 +153,34 @@ make capstone-all TRACK=<mapping|longctx|agentic> STUDENT=<your_id>
 - Module 1 may yield diffuse commitment on small checkpoints; policies (constraints-first + edge pinning) remain valid even without a single causal layer.
 - **All evaluation runs use deterministic profile** unless explicitly testing sampling behavior.
 
+### Model install (Ollama)
+```bash
+ollama pull gpt-oss:latest   # or your chosen model
+```
+
+### Python version
+
+* Tested on **Python 3.10.x**. Use `pyenv` or your environment manager to match.
+
+## Prompt Mentor (review → clarify → rewrite → verify)
+
+Run a student's prompt through the research-aligned evaluator and rewriter. Optional interactive clarifications if intent/feasibility/output contract is unclear.
+
+```bash
+# non-interactive (one-shot critique + perfected prompt)
+python tools/mentor.py path/to/student_prompt.txt
+
+# interactive (ask clarifying questions)
+python tools/mentor.py path/to/student_prompt.txt --interactive
+
+# with a domain adapter (adds the right output contract)
+python tools/mentor.py path/to/student_prompt.txt --domain mapping
+```
+
+Outputs (in `outputs/`):
+
+- *_report.txt — Gates 0–7 review (fail/pass, redlines, ablation plan)
+- *_questions.txt — (if interactive) clarifications captured
+- *_perfected.md — final, skeleton-compliant, deterministic prompt
+- *_verification.txt — dry evaluation of the perfected prompt
+

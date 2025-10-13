@@ -46,6 +46,9 @@ clean:
 install:
 	pip install -r env/requirements.txt
 
+doctor:
+	python tools/doctor.py
+
 # Ablate exemplars and print mini table (0-shot vs 1-shot vs 2-shot)
 ablate-exemplars:
 	python tools/ablate_exemplars.py --mode one --seeds 42 43 44 45 46 --out results/module3
@@ -86,6 +89,24 @@ capstone-guard:
 
 capstone-all: capstone-run capstone-score capstone-guard
 
+# Mapping (line-per-sample outputs)
+capstone-run-mapping:
+	python tools/capstone_run.py --track mapping --dir capstone/$(STUDENT) --profile deterministic --seeds 42 43 44 45 46
+
+capstone-score-mapping:
+	python tools/capstone_score.py --track mapping --dir capstone/$(STUDENT) --split optimized --out capstone/$(STUDENT)/results/scored_optimized.json
+	python tools/capstone_score.py --track mapping --dir capstone/$(STUDENT) --split baseline  --out capstone/$(STUDENT)/results/scored_baseline.json
+
+# Agentic (strict JSON)
+capstone-run-agentic:
+	python tools/run_agentic.py --prompt capstone/$(STUDENT)/prompts/optimized.txt \
+		--scenario capstone/$(STUDENT)/data/dev.txt \
+		--out capstone/$(STUDENT)/runs/optimized --seeds 42 43 44 45 46
+
+# Prompt refiner — improve a student's prompt
+refine-prompt:
+	python tools/prompt_refiner.py --in $(IN) --out $(OUT) --model $(MODEL)
+
 # Help
 help:
 	@echo "Available targets:"
@@ -106,3 +127,7 @@ help:
 	@echo "  capstone-all      - Run, score, and guard capstone"
 	@echo "  clean             - Clean artifacts and temp files"
 	@echo "  install           - Install dependencies"
+	@echo "  mentor            - Run Prompt Mentor CLI"
+
+mentor:
+	python tools/mentor.py path/to/prompt.txt --interactive --domain general
