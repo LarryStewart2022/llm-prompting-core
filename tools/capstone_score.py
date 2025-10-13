@@ -8,83 +8,54 @@ import math
 import pathlib
 import subprocess
 import sys
+import unicodedata
+
+def _nfc(s: str) -> str:
+    return unicodedata.normalize("NFC", s)
 
 
-def score_mapping(capstone_dir: pathlib.Path) -> int:
-    """Score mapping track using exact-match accuracy."""
-    gold = capstone_dir / "data" / "gold.jsonl"
-    baseline_runs = capstone_dir / "runs" / "baseline"
-    optimized_runs = capstone_dir / "runs" / "optimized"
-    results_dir = capstone_dir / "results"
-    results_dir.mkdir(parents=True, exist_ok=True)
-    
-    # Placeholder: adapt your Module 3 scoring logic
-    # For now, stub with manual aggregation
-    print("[mapping] Scoring baseline...")
-    baseline_scores = []
-    for run_file in sorted(baseline_runs.glob("out_seed*.jsonl")):
-        seed = int(run_file.stem.replace("out_seed", ""))
-        # Parse JSONL, compute accuracy vs gold
-        acc = 0.0  # TODO: implement exact-match scoring
-        baseline_scores.append({"seed": seed, "acc": acc, "path": str(run_file)})
-    
-    baseline_result = {
-        "n": len(baseline_scores),
-        "per_seed": baseline_scores,
-        "mean_acc": sum(s["acc"] for s in baseline_scores) / len(baseline_scores) if baseline_scores else 0.0
-    }
-    (results_dir / "scored_baseline.json").write_text(json.dumps(baseline_result, indent=2), encoding="utf-8")
-    
-    print("[mapping] Scoring optimized...")
-    optimized_scores = []
-    for run_file in sorted(optimized_runs.glob("out_seed*.jsonl")):
-        seed = int(run_file.stem.replace("out_seed", ""))
-        acc = 0.0  # TODO: implement exact-match scoring
-        optimized_scores.append({"seed": seed, "acc": acc, "path": str(run_file)})
-    
-    optimized_result = {
-        "n": len(optimized_scores),
-        "per_seed": optimized_scores,
-        "mean_acc": sum(s["acc"] for s in optimized_scores) / len(optimized_scores) if optimized_scores else 0.0
-    }
-    (results_dir / "scored_optimized.json").write_text(json.dumps(optimized_result, indent=2), encoding="utf-8")
-    
-    # Compute delta and CI
-    m_opt = optimized_result["mean_acc"]
-    m_base = baseline_result["mean_acc"]
-    delta_pp = (m_opt - m_base) * 100.0
-    
-    # Simple SE and CI (independent seeds)
-    def se(scores):
-        if len(scores) < 2:
-            return float('nan')
-        accs = [s["acc"] for s in scores]
-        mean_acc = sum(accs) / len(accs)
-        variance = sum((a - mean_acc)**2 for a in accs) / (len(accs) - 1)
-        return math.sqrt(variance / len(accs))
-    
-    se_opt = se(optimized_scores)
-    se_base = se(baseline_scores)
-    se_delta = math.sqrt((se_opt**2 if not math.isnan(se_opt) else 0) + 
-                         (se_base**2 if not math.isnan(se_base) else 0))
-    z = 1.96  # 95% CI
-    ci_lo = delta_pp - z * se_delta * 100.0
-    ci_hi = delta_pp + z * se_delta * 100.0
-    
-    summary = {
-        "track": "mapping",
-        "acc_baseline": m_base,
-        "acc_optimized": m_opt,
-        "delta_pp": delta_pp,
-        "ci_95": {"lo": ci_lo, "hi": ci_hi},
-        "n_seeds": len(baseline_scores),
-        "baseline": baseline_result,
-        "optimized": optimized_result
-    }
-    (results_dir / "summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
-    
-    print(f"[ok] mapping scored: Δ={delta_pp:.2f} pp, CI95=[{ci_lo:.2f},{ci_hi:.2f}]")
-    return 0
+def _read_jsonl(p: pathlib.Path, key: str) -> list[str]:
+    vals: list[str] = []
+    with p.open(encoding="utf-8") as f:
+        for line in f:
+            if not line.strip():
+                continue
+            obj = json.loads(line)
+            vals.append(_nfc(obj[key]).strip())
+    return vals
+
+
+def _read_outputs(out_path: pathlib.Path) -> list[str]:
+    # one prediction per line, aligned to dev.jsonl
+    lines = [_nfc(ln.rstrip("\n")) for ln in out_path.read_text(encoding="utf-8").splitlines()]
+    return lines
+
+
+def _score_exact(pred: list[str], gold: list[str]) -> float:
+    if len(pred) != len(gold):
+        # misalignment is a hard fail: score 0
+        return 0.0
+    correct = sum(1 for p, g in zip(pred, gold) if p == g)
+    return correct / max(1, len(gold))
+
+
+def score_mapping(student_dir: pathlib.Path, split: str = "optimized") -> dict:
+    base = student_dir.resolve()
+    dev = base / "data" / "dev.jsonl"
+    gold = base / "data" / "gold.jsonl"
+    runs = base / "runs" / split
+    assert dev.exists() and gold.exists() and runs.exists(), "missing mapping files/runs"
+
+    gold_y = _read_jsonl(gold, "output")
+    results = []
+    for out_file in sorted(runs.glob("out_seed*.out")):
+        seed = int(out_file.stem.split("seed")[-1])
+        pred = _read_outputs(out_file)
+        acc = _score_exact(pred, gold_y)
+        results.append({"seed": seed, "acc": acc, "path": str(out_file)})
+
+    mean_acc = sum(r["acc"] for r in results) / max(1, len(results))
+    return {"n": len(results), "per_seed": results, "mean_acc": mean_acc}
 
 
 def score_longctx(capstone_dir: pathlib.Path) -> int:
@@ -188,6 +159,9 @@ def main() -> int:
     ap.add_argument("--track", required=True, choices=["mapping", "longctx", "agentic"],
                     help="Track: mapping|longctx|agentic")
     ap.add_argument("--dir", required=True, help="Capstone directory (e.g., capstone/student_id)")
+    ap.add_argument("--split", default="optimized", choices=["baseline", "optimized"],
+                    help="Run split to score (mapping only)")
+    ap.add_argument("--out", help="Path to write scored JSON (mapping only)")
     args = ap.parse_args()
     
     capstone_dir = pathlib.Path(args.dir).resolve()
@@ -196,7 +170,15 @@ def main() -> int:
         return 1
     
     if args.track == "mapping":
-        return score_mapping(capstone_dir)
+        scored = score_mapping(capstone_dir, args.split)
+        if not args.out:
+            print("[error] --out is required for mapping scoring", file=sys.stderr)
+            return 1
+        out_path = pathlib.Path(args.out)
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(json.dumps(scored, indent=2), encoding="utf-8")
+        print(f"[ok] mapping/{args.split}: mean_acc={scored['mean_acc']:.3f}  seeds={scored['n']}")
+        return 0
     elif args.track == "longctx":
         return score_longctx(capstone_dir)
     elif args.track == "agentic":

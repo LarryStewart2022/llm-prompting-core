@@ -100,9 +100,35 @@ def check_evidence(capstone_dir: pathlib.Path, track: str) -> dict:
     summary = results_dir / "summary.json"
     
     if not summary.exists():
-        return {"pass": False, "reason": "summary.json not found"}
-    
-    data = json.loads(summary.read_text(encoding="utf-8"))
+        # Fallback for mapping: compute delta/CI from per-split scored files
+        if track == "mapping":
+            opt = results_dir / "scored_optimized.json"
+            base = results_dir / "scored_baseline.json"
+            if not (opt.exists() and base.exists()):
+                return {"pass": False, "reason": "summary.json not found"}
+            opt_data = json.loads(opt.read_text(encoding="utf-8"))
+            base_data = json.loads(base.read_text(encoding="utf-8"))
+            m_opt = opt_data.get("mean_acc", 0.0)
+            m_base = base_data.get("mean_acc", 0.0)
+            delta_pp = (m_opt - m_base) * 100.0
+            def se(scores):
+                accs = [s.get("acc", 0.0) for s in scores]
+                if len(accs) < 2:
+                    return float('nan')
+                mean_acc = sum(accs) / len(accs)
+                variance = sum((a - mean_acc) ** 2 for a in accs) / (len(accs) - 1)
+                return (variance / len(accs)) ** 0.5
+            se_opt = se(opt_data.get("per_seed", []))
+            se_base = se(base_data.get("per_seed", []))
+            se_delta = ((0 if (se_opt != se_opt) else se_opt ** 2) + (0 if (se_base != se_base) else se_base ** 2)) ** 0.5
+            z = 1.96
+            ci_lo = delta_pp - z * se_delta * 100.0
+            ci_hi = delta_pp + z * se_delta * 100.0
+            data = {"delta_pp": delta_pp, "ci_95": {"lo": ci_lo, "hi": ci_hi}}
+        else:
+            return {"pass": False, "reason": "summary.json not found"}
+    else:
+        data = json.loads(summary.read_text(encoding="utf-8"))
     
     if track == "mapping":
         # Δ ≥ 10 pp, CI95 lower bound > 0
