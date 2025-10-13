@@ -1,0 +1,14 @@
+{
+  "prompt_path": "/mnt/AI_DATA/applications/llm-prompting-core/capstone/demo_student/prompts/baseline.txt",
+  "doc_path": "/mnt/AI_DATA/applications/llm-prompting-core/capstone/demo_student/data/dev.txt",
+  "model": "gpt-oss:latest",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "n_outputs": 5,
+  "generated_at": "2025-10-12 21:42:21"
+}

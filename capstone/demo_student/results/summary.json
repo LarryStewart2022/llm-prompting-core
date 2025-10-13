@@ -1,0 +1,73 @@
+{
+  "acc_opt": 1.0,
+  "acc_mid": 0.0,
+  "delta_pp": 100.0,
+  "ci_95": {
+    "lo": 100.0,
+    "hi": 100.0
+  },
+  "n_seeds_opt": 5,
+  "n_seeds_mid": 5,
+  "opt": {
+    "n": 5,
+    "per_seed": [
+      {
+        "seed": 42,
+        "acc": 1.0,
+        "path": "/mnt/AI_DATA/applications/llm-prompting-core/capstone/demo_student/runs/optimized/out_seed42.out"
+      },
+      {
+        "seed": 43,
+        "acc": 1.0,
+        "path": "/mnt/AI_DATA/applications/llm-prompting-core/capstone/demo_student/runs/optimized/out_seed43.out"
+      },
+      {
+        "seed": 44,
+        "acc": 1.0,
+        "path": "/mnt/AI_DATA/applications/llm-prompting-core/capstone/demo_student/runs/optimized/out_seed44.out"
+      },
+      {
+        "seed": 45,
+        "acc": 1.0,
+        "path": "/mnt/AI_DATA/applications/llm-prompting-core/capstone/demo_student/runs/optimized/out_seed45.out"
+      },
+      {
+        "seed": 46,
+        "acc": 1.0,
+        "path": "/mnt/AI_DATA/applications/llm-prompting-core/capstone/demo_student/runs/optimized/out_seed46.out"
+      }
+    ],
+    "mean_acc": 1.0
+  },
+  "mid": {
+    "n": 5,
+    "per_seed": [
+      {
+        "seed": 42,
+        "acc": 0.0,
+        "path": "/mnt/AI_DATA/applications/llm-prompting-core/capstone/demo_student/runs/baseline/out_seed42.out"
+      },
+      {
+        "seed": 43,
+        "acc": 0.0,
+        "path": "/mnt/AI_DATA/applications/llm-prompting-core/capstone/demo_student/runs/baseline/out_seed43.out"
+      },
+      {
+        "seed": 44,
+        "acc": 0.0,
+        "path": "/mnt/AI_DATA/applications/llm-prompting-core/capstone/demo_student/runs/baseline/out_seed44.out"
+      },
+      {
+        "seed": 45,
+        "acc": 0.0,
+        "path": "/mnt/AI_DATA/applications/llm-prompting-core/capstone/demo_student/runs/baseline/out_seed45.out"
+      },
+      {
+        "seed": 46,
+        "acc": 0.0,
+        "path": "/mnt/AI_DATA/applications/llm-prompting-core/capstone/demo_student/runs/baseline/out_seed46.out"
+      }
+    ],
+    "mean_acc": 0.0
+  }
+}

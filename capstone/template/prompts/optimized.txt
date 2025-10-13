@@ -1,0 +1,28 @@
+<HEADER>
+You <brief task description>.
+
+<CONSTRAINTS>
+- <Constraint 1: e.g., Normalize Unicode to NFC; prohibit NBSP>
+- <Constraint 2: e.g., Output exactly one line, or `UNKNOWN` if uncertain>
+- <Constraint 3: e.g., No reasoning or extra words; output only the final answer>
+- <Add more constraints as needed>
+
+<FORMAT EXEMPLARS>
+# Optional: policy-only exemplar (if ablation shows positive Δ)
+# If zero-shot is better, delete this section
+Input: <Example>
+Output: `UNKNOWN`
+
+<CONTENT_OR_QUERY>
+Input: <YOUR_INPUT_HERE>
+Output:
+
+<EDGE_PIN_RESTATEMENT>
+<Restate the single most critical constraint here>
+
+<STOP>
+END_OF_INSTRUCTIONS
+
+<DECODING_SPEC>
+temperature=0.0; top_p=1.0; max_new_tokens=<appropriate>; seed=42; stop=["END_OF_INSTRUCTIONS"]
+

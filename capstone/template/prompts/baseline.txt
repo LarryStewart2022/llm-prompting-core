@@ -1,0 +1,11 @@
+# Baseline Prompt
+
+## Instructions
+<Your original prompt before optimization goes here>
+
+## Example (delete this section)
+You are a helpful assistant. Given a country name, output its capital city.
+
+Input: France
+Output:
+
