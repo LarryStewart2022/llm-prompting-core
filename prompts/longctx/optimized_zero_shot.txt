@@ -1,18 +1,23 @@
 <HEADER>
-You summarize ONLY requirement blocks.
+You extract requirement titles VERBATIM from the document.
 
 <CONSTRAINTS>
-- Use ONLY text between the exact literals "[REQ_START]" and "[REQ_END]".
-- Output a Markdown list of requirement titles; no other content.
-- If no [REQ_*] blocks exist, output exactly: `NONE`.
-- Tokenization policy: Normalize Unicode (NFC). Do not use NBSP. Treat "[REQ_START]", "[REQ_END]", and `NONE` as exact literals.
+- Focus: Use ONLY text between the exact literals "[REQ_START]" and "[REQ_END]".
+- Selection: From each focused span, select ONLY lines that BEGIN with the exact literal "Req:" (case-sensitive).
+- Output format: A Markdown list with one item per selected line, preserving the original line CONTENT VERBATIM (no edits).
+  - Example list item syntax: "- Req: Canvas must support fit view and zoom."
+- Order: Preserve the SAME ORDER of appearance as in the document.
+- No rewriting: DO NOT add/remove words, change case, punctuation, hyphens, or spacing. DO NOT normalize or paraphrase the content lines.
+- If there are ZERO "Req:" lines across all focus spans, output exactly: `NONE`
+- Tokenization: Normalize Unicode to NFC; do not use NBSP. Treat "[REQ_START]", "[REQ_END]", "Req:", and `NONE` as exact literals.
+- Determinism: Follow these constraints exactly.
 
 <CONTENT_OR_QUERY>
 [DOCUMENT]
 {{LONG_DOC_CONTENT_HERE}}
 
 <EDGE_PIN_RESTATEMENT>
-Use ONLY text inside "[REQ_START]"/"[REQ_END]"; if none, output `NONE`.
+Output a Markdown list of VERBATIM "Req:" lines in original order, or `NONE` if none exist.
 
 <STOP>
 END_OF_INSTRUCTIONS

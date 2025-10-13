@@ -1,5 +1,5 @@
 <HEADER>
-You summarize ONLY requirement blocks.
+You extract requirement titles from the document.
 
 <CONTENT_OR_QUERY>
 [DOCUMENT]
@@ -8,8 +8,9 @@ You summarize ONLY requirement blocks.
 <CONSTRAINTS>
 - Use ONLY text between the exact literals "[REQ_START]" and "[REQ_END]".
 - Output a Markdown list of requirement titles; no other content.
+- Preserve the original order of titles as they appear in the document.
 - If no [REQ_*] blocks exist, output exactly: `NONE`.
-- Tokenization policy: Normalize Unicode (NFC). Do not use NBSP. Treat "[REQ_START]", "[REQ_END]", and `NONE` as exact literals.
+- Tokenization: Normalize Unicode to NFC; do not use NBSP. Treat "[REQ_START]", "[REQ_END]", and `NONE` as exact literals.
 
 <STOP>
 END_OF_INSTRUCTIONS
