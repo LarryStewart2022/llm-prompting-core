@@ -65,10 +65,12 @@ def apply_domain_adapter(prompt_text: str, domain: str) -> str:
     return prompt_text + "\n\n<DOMAIN_ADAPTER>\n" + adapter + "\n</DOMAIN_ADAPTER>\n"
 
 
-def write_out(outdir: pathlib.Path, ts: str, name: str, text: str) -> None:
-    p = outdir / f"{ts}_{name}"
+def write_out(outdir: pathlib.Path, ts: str, name: str, text: str, fixed_names: bool) -> pathlib.Path:
+    filename = name if fixed_names else f"{ts}_{name}"
+    p = outdir / filename
     p.write_text(text, encoding="utf-8")
     print(f"{BANNER} wrote {p}")
+    return p
 
 
 def main() -> int:
@@ -77,6 +79,7 @@ def main() -> int:
     ap.add_argument("--interactive", action="store_true", help="Ask clarifying questions if evaluator detects gaps")
     ap.add_argument("--domain", choices=["general","mapping","longctx","agentic"], default="general", help="Optional domain adapter")
     ap.add_argument("--outdir", default="outputs", help="Output directory")
+    ap.add_argument("--fixed-names", action="store_true", help="Write report.txt/after.md/verification.txt instead of timestamped filenames")
     args = ap.parse_args()
 
     src = pathlib.Path(args.prompt_file).expanduser().resolve()
@@ -91,7 +94,7 @@ def main() -> int:
 
     # 1) Evaluate (Gates 0–7)
     report = eng.evaluate(student_prompt)
-    write_out(outdir, ts, "report.txt", report)
+    report_path = write_out(outdir, ts, "report.txt", report, args.fixed_names)
 
     # 2) Clarify (optional)
     clarifications = ""
@@ -100,18 +103,27 @@ def main() -> int:
         if qs:
             clarifications = ask_user(qs)
             student_prompt = merge_clarifications(student_prompt, clarifications)
-            write_out(outdir, ts, "questions.txt", clarifications)
+            write_out(outdir, ts, "questions.txt", clarifications, args.fixed_names)
 
     # 3) Domain adapter (optional)
     student_prompt = apply_domain_adapter(student_prompt, args.domain)
 
     # 4) Rewrite (LLM-native perfected prompt)
     improved = eng.rewrite(student_prompt)
-    write_out(outdir, ts, "perfected.md", improved)
+    improved_name = "after.md" if args.fixed_names else "perfected.md"
+    improved_path = write_out(outdir, ts, improved_name, improved, args.fixed_names)
 
     # 5) Verify improved prompt (dry evaluation)
     verification = eng.evaluate(improved)
-    write_out(outdir, ts, "verification.txt", verification)
+    verification_path = write_out(outdir, ts, "verification.txt", verification, args.fixed_names)
+
+    # Guardrail banner on verification failures
+    try:
+        has_fail = any((ln.strip().startswith("- G") and "FAIL" in ln) for ln in verification.splitlines())
+    except Exception:
+        has_fail = False
+    if has_fail:
+        print(f"{BANNER} VERIFICATION FAIL — see {verification_path} (Gate Gx)")
 
     print(f"{BANNER} done.")
     return 0
