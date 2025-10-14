@@ -130,4 +130,26 @@ help:
 	@echo "  mentor            - Run Prompt Mentor CLI"
 
 mentor:
-	python tools/mentor.py path/to/prompt.txt --interactive --domain general
+	python tools/mentor.py $(PROMPT) --interactive --domain $(DOMAIN)
+
+# Prompt Gallery (generate from Mentor)
+gallery:
+	# Mapping
+	python tools/mentor.py prompts/gallery/01_mapping/before.txt --domain mapping --outdir prompts/gallery/01_mapping --fixed-names || true
+	# Long-context
+	python tools/mentor.py prompts/gallery/02_longctx/before.txt --domain longctx --outdir prompts/gallery/02_longctx --fixed-names || true
+	# Agentic
+	python tools/mentor.py prompts/gallery/03_agentic/before.txt --domain agentic --outdir prompts/gallery/03_agentic --fixed-names || true
+	# Classification
+	python tools/mentor.py prompts/gallery/04_classification/before.txt --domain general --outdir prompts/gallery/04_classification --fixed-names || true
+	# Structured extraction
+	python tools/mentor.py prompts/gallery/05_structured/before.txt --domain general --outdir prompts/gallery/05_structured --fixed-names || true
+	# Summarization
+	python tools/mentor.py prompts/gallery/06_summarization/before.txt --domain general --outdir prompts/gallery/06_summarization --fixed-names || true
+	# Safety/feasibility
+	python tools/mentor.py prompts/gallery/07_safety/before.txt --domain general --outdir prompts/gallery/07_safety --fixed-names || true
+	# Codegen (deterministic)
+	python tools/mentor.py prompts/gallery/08_codegen/before.txt --domain general --outdir prompts/gallery/08_codegen --fixed-names || true
+	@echo "[ok] gallery refreshed"
+# usage:
+# make mentor PROMPT=/path/to/prompt.txt DOMAIN=mapping

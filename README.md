@@ -184,3 +184,7 @@ Outputs (in `outputs/`):
 - *_perfected.md — final, skeleton-compliant, deterministic prompt
 - *_verification.txt — dry evaluation of the perfected prompt
 
+> Tip: If the Mentor asks clarifying questions, answer them concisely (e.g., "SIMULATE; strict JSON schema {...}; UNKNOWN when missing"). The more precise your answers, the stronger the final prompt. If your task matches a domain, pass `--domain mapping|longctx|agentic` to automatically add the correct output contract.
+
+*See `prompts/gallery/` for 8 before/after examples produced by the Mentor (with critiques and verification).* 
+
