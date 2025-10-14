@@ -1,0 +1,2 @@
+Write a Python function to reverse a string and print a friendly explanation.
+

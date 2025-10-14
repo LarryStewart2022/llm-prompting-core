@@ -1,0 +1,2 @@
+Map countries to their capitals. France? Germany? Just try to be accurate and friendly.
+

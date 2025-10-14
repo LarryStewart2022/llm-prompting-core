@@ -1,0 +1,2 @@
+Classify product feedback as POSITIVE, NEGATIVE, or MIXED. Explain briefly.
+

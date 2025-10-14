@@ -1,0 +1,2 @@
+Extract key fields from the following text and return a neat JSON. Fill missing fields sensibly.
+

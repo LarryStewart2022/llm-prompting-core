@@ -1,0 +1,5 @@
+Summarize the document and include the most important lines. Be descriptive.
+[REQ_START]
+Req: Canvas must support fit view and zoom.
+[REQ_END]
+
